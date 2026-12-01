@@ -24,6 +24,33 @@ against `configs/vitpose_b.json`. No training data or licensed body-model assets
 Obtain MANO, SMPL-X and ARCTIC through their respective official access/license procedures.
 See [data setup](docs/data-setup.md) for paths and preparation.
 
+## Trained checkpoint
+
+[Download best.pt from Google Drive](https://drive.google.com/file/d/1X7d7rI0OuJL8wMbw9NK2AvvP0wQGwxm3/view?usp=sharing)
+
+This is the selected **scaled-run epoch-13** checkpoint. It includes the fine-tuned ViT encoder,
+transformer decoder, learned landmark queries, and coordinate/uncertainty and visibility heads
+in one file. Separate pretrained ViTPose weights are only needed to start training, not to
+evaluate this checkpoint. The pinned MAMMA source checkout above is still required.
+
+Save the downloaded file as `checkpoints/best.pt`, then verify it on Linux:
+
+```bash
+sha256sum checkpoints/best.pt
+```
+
+Expected SHA256: `d85593439037d3814c767f3714852dd7cc6d03475f5f985c56f47060516a031f`.
+
+To use the evaluation commands below with the downloaded checkpoint:
+
+```bash
+export RUN_OUTPUT="$PWD/checkpoints"
+```
+
+MANO files and camera calibration are additionally required for multiview mesh fitting.
+Prepared ARCTIC data is required for the ARCTIC evaluation command; the external evaluation
+commands below download their own small subsets.
+
 ## Train the final configuration
 
 `configs/scaled_training.json` records the final hyperparameters. `--batch-size` is the **global**
