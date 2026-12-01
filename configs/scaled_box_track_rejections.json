@@ -1,0 +1,18 @@
+{
+  "s01/box_use_02": {
+    "initial_reference_rejected_frames": [
+      611,
+      616,
+      621
+    ],
+    "reason": "Visual inspection found false-positive original-reference matches after large rotation, due to repeated printed box faces. Invalidate these original-reference tracks before alternate-anchor recovery; do not reject recovered tracks.",
+    "recovery_reference_order": [
+      611,
+      461,
+      516
+    ],
+    "manual_anchors_config": "configs/scaled_box_timeline_manual.json",
+    "raw_backup": "outputs/scaled-data/box-timeline-v2/tracks/s01-box_use_02.before-visual-correction.json",
+    "frame515_correction": "Added manual anchors 501, 506, 516, 536; recovered unsupported samples from anchor 516. Visually checked all stride-five samples 491\u2013546 in cameras 1/3/6/8. Backup under box-timeline-v2/corrections/s01-box_use_02-frame515."
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "coordinate_system": "360x360 fixed timeline crops; physical corner ids match approved static cuboids",
+  "annotations": [
+    {
+      "sequence": "s04/laptop_use_01",
+      "frame": 567,
+      "reason": "Automatic feature support insufficient; manually matched visible bottom corners in cameras 1 and 3; top hidden by laptop.",
+      "observations": [
+        [
+          1,
+          4,
+          141,
+          251
+        ],
+        [
+          1,
+          5,
+          268,
+          231
+        ],
+        [
+          1,
+          7,
+          70,
+          217
+        ],
+        [
+          3,
+          4,
+          270,
+          237
+        ],
+        [
+          3,
+          6,
+          72,
+          224
+        ],
+        [
+          3,
+          7,
+          131,
+          259
+        ]
+      ]
+    },
+    {
+      "sequence": "s05/laptop_use_01",
+      "frame": 216,
+      "reason": "Additional reference during laptop shadow changes; visible bottom corners in cameras 1 and 3.",
+      "observations": [
+        [
+          1,
+          4,
+          155,
+          253
+        ],
+        [
+          1,
+          5,
+          274,
+          232
+        ],
+        [
+          1,
+          7,
+          79,
+          215
+        ],
+        [
+          3,
+          4,
+          277,
+          230
+        ],
+        [
+          3,
+          6,
+          83,
+          219
+        ],
+        [
+          3,
+          7,
+          146,
+          253
+        ]
+      ]
+    },
+    {
+      "sequence": "s05/laptop_use_01",
+      "frame": 506,
+      "reason": "Additional reference during laptop shadow changes; visible bottom corners in cameras 1 and 3.",
+      "observations": [
+        [
+          1,
+          4,
+          153,
+          247
+        ],
+        [
+          1,
+          5,
+          264,
+          224
+        ],
+        [
+          1,
+          7,
+          65,
+          211
+        ],
+        [
+          3,
+          4,
+          260,
+          232
+        ],
+        [
+          3,
+          6,
+          59,
+          229
+        ],
+        [
+          3,
+          7,
+          137,
+          258
+        ]
+      ]
+    },
+    {
+      "sequence": "s07/laptop_use_01",
+      "frame": 611,
+      "reason": "Single unsupported feature-tracking sample during hand/shadow occlusion; visible bottom corners provide manual multiview support.",
+      "observations": [
+        [
+          1,
+          4,
+          142,
+          255
+        ],
+        [
+          1,
+          5,
+          274,
+          238
+        ],
+        [
+          1,
+          7,
+          76,
+          212
+        ],
+        [
+          3,
+          4,
+          279,
+          237
+        ],
+        [
+          3,
+          6,
+          81,
+          220
+        ],
+        [
+          3,
+          7,
+          133,
+          258
+        ]
+      ]
+    }
+  ]
+}

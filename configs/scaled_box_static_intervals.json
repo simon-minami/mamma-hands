@@ -1,0 +1,10 @@
+{
+  "s01/box_grab_01": [
+    {
+      "start": 526,
+      "end": 732,
+      "anchor_frame": 631,
+      "reason": "Detailed four-view inspection shows stable box after final rotation. Replaces occasional incorrect feature matches."
+    }
+  ]
+}

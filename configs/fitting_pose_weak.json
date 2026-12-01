@@ -1,0 +1,26 @@
+{
+  "weighting": "uncertainty_visibility",
+  "visibility_floor": 0.2,
+  "sigma_floor_crop_px": 1.0,
+  "robust_scale": 8.0,
+  "shape_prior_weight": 0.0001,
+  "pose_prior_weight": 0.001,
+  "robust_kind": "geman_mcclure",
+  "stage_steps": [
+    25,
+    50,
+    25
+  ],
+  "lbfgs_lr": 1.0,
+  "lbfgs_inner_steps": 20,
+  "tolerance_grad": 1e-07,
+  "tolerance_change": 1e-09,
+  "early_stop_relative": 1e-06,
+  "early_stop_patience": 3,
+  "triangulation_threshold": 4.0,
+  "triangulation_min_views": 3,
+  "triangulation_min_angle_deg": 2.0,
+  "alignment_scale_m": 0.01,
+  "translation_parameter_scale_m": 0.1,
+  "minimum_palm_landmarks": 3
+}

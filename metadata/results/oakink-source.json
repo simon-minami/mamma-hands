@@ -1,0 +1,5 @@
+{
+  "source": "JubSteven/POEM-v2",
+  "revision": "d6f16d9c28652e2916624256734a89159f5ccf39",
+  "selection": "First complete four-view sample at 0%, 25%, 50%, 75% byte offsets of test shards 0,9,18,27,36,45. Fixed before inference; convenience sample, not official benchmark."
+}

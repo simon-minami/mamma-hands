@@ -1,0 +1,1185 @@
+[
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 15,
+    "side": "right",
+    "object": "bowl",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 15,
+    "side": "right",
+    "object": "bowl",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 15,
+    "side": "right",
+    "object": "bowl",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 15,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 15,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 15,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 29,
+    "side": "right",
+    "object": "bowl",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 29,
+    "side": "right",
+    "object": "bowl",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 29,
+    "side": "right",
+    "object": "bowl",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 29,
+    "side": "right",
+    "object": "bowl",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 29,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 29,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 29,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 44,
+    "side": "right",
+    "object": "bowl",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 44,
+    "side": "right",
+    "object": "bowl",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 44,
+    "side": "right",
+    "object": "bowl",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 44,
+    "side": "right",
+    "object": "bowl",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 44,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 44,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 44,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 58,
+    "side": "right",
+    "object": "bowl",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 58,
+    "side": "right",
+    "object": "bowl",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 58,
+    "side": "right",
+    "object": "bowl",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 58,
+    "side": "right",
+    "object": "bowl",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 58,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 58,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150906",
+    "source_frame": 58,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 15,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 15,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 15,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 15,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 15,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 15,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 15,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 15,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 29,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 29,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 29,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 29,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 29,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 29,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 29,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 29,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 44,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 44,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 44,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 44,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 44,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 44,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 44,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 44,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 58,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 58,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 58,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 58,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 58,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 58,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 58,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_145132",
+    "source_frame": 58,
+    "side": "left",
+    "object": "potted_meat_can",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 14,
+    "side": "right",
+    "object": "bowl",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 14,
+    "side": "right",
+    "object": "bowl",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 14,
+    "side": "right",
+    "object": "bowl",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 14,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 14,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 14,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 28,
+    "side": "right",
+    "object": "bowl",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 28,
+    "side": "right",
+    "object": "bowl",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 28,
+    "side": "right",
+    "object": "bowl",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 28,
+    "side": "right",
+    "object": "bowl",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 28,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 28,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 28,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 43,
+    "side": "right",
+    "object": "bowl",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 43,
+    "side": "right",
+    "object": "bowl",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 43,
+    "side": "right",
+    "object": "bowl",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 43,
+    "side": "right",
+    "object": "bowl",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 43,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 43,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 43,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 57,
+    "side": "right",
+    "object": "bowl",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 57,
+    "side": "right",
+    "object": "bowl",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 57,
+    "side": "right",
+    "object": "bowl",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 57,
+    "side": "right",
+    "object": "bowl",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 57,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 57,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200709-subject-01/20200709_150654",
+    "source_frame": 57,
+    "side": "right",
+    "object": "bowl",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 15,
+    "side": "left",
+    "object": "mug",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 15,
+    "side": "left",
+    "object": "mug",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 15,
+    "side": "left",
+    "object": "mug",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 15,
+    "side": "left",
+    "object": "mug",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 15,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 15,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 15,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 29,
+    "side": "left",
+    "object": "mug",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 29,
+    "side": "left",
+    "object": "mug",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 29,
+    "side": "left",
+    "object": "mug",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 29,
+    "side": "left",
+    "object": "mug",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 29,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 29,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 29,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 44,
+    "side": "left",
+    "object": "mug",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 44,
+    "side": "left",
+    "object": "mug",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 44,
+    "side": "left",
+    "object": "mug",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 44,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 44,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 44,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 58,
+    "side": "left",
+    "object": "mug",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 58,
+    "side": "left",
+    "object": "mug",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 58,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 58,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 58,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_154103",
+    "source_frame": 58,
+    "side": "left",
+    "object": "mug",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 14,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 14,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 14,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 14,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 14,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 14,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 14,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 14,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 28,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 28,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 28,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 28,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 28,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 28,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 28,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 28,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 43,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 43,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 43,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 43,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 43,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 43,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 43,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 43,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 57,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 57,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 57,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 57,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 57,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_155922",
+    "source_frame": 57,
+    "side": "left",
+    "object": "foam_brick",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 14,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 14,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 14,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 14,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 14,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 14,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 14,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 28,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 28,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 28,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "840412060917"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 28,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 28,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 28,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 28,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 41,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 41,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 41,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "841412060263"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 41,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 41,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 41,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 41,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122062010"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 55,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "836212060125"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 55,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "839512060362"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 55,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122060857"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 55,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122060861"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 55,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122061900"
+  },
+  {
+    "sequence": "20200813-subject-02/20200813_150911",
+    "source_frame": 55,
+    "side": "right",
+    "object": "tuna_fish_can",
+    "camera": "932122062010"
+  }
+]

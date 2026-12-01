@@ -1,0 +1,2407 @@
+{
+  "s01/box_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 108,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-000.jpg",
+    "proposal_sha256": "63130649197b60b5960be18c3f1cbf59d2a072a449c450298a9bc0999c28f044",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/box_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 88,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-000.jpg",
+    "proposal_sha256": "031bc3f38735ae3dec17868db850ae8315b12317c226cf2e91517f072c277433",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/capsulemachine_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 68,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-000.jpg",
+    "proposal_sha256": "c4ebb5642b9e3b5d12b101c77b8d5aaa5a4edf1d5a4d49f0d5d8b734fb38755a",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/capsulemachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 95,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-000.jpg",
+    "proposal_sha256": "5c0446879687fc1c1cbb0ca1a3508e19ad364f074bbea56f76aa99dddd9a8f27",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/capsulemachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 73,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-000.jpg",
+    "proposal_sha256": "614ccd96b30e87d6e01882add66f3cc1f546e88fdf37e5a06bf95b0e39f80710",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/ketchup_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 93,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-005.jpg",
+    "proposal_sha256": "049e1f05a903eb9ed73228c95cab0c02488a8d29c7556275f8e105ccaa10c036",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/laptop_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 90,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-005.jpg",
+    "proposal_sha256": "cab3d4df436f0b633c1ccb524df0b7dc44ca21f96fc014f204ad84cfff222453",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/laptop_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 94,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-005.jpg",
+    "proposal_sha256": "7889923322563d49723b155325e076ca7c6726c66bf44c04a2c1ca9837fde699",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/laptop_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 122,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-005.jpg",
+    "proposal_sha256": "91bd2cc0ae231ad49612809cf9b7bde2ef8e9975d311bd04f885550ee8afafe5",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/microwave_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 93,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213824-005.jpg",
+    "proposal_sha256": "f9c1d805d577616c5eebfd902dfd9573234f6e1eddf6ae2cc04e5b1e87d9e96d",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/phone_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 88,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-000.jpg",
+    "proposal_sha256": "2be46ce2d8b854e679a9a78271fa3b942989517b52a51c78df4376f457c1c7f9",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/scissors_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 86,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-000.jpg",
+    "proposal_sha256": "44cbda7c1ab993b1fa0dbd2267da9dac7d05403f568a99a8aa60a058a94af924",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/waffleiron_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 73,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-000.jpg",
+    "proposal_sha256": "b829d3806055077629f9e0d11222d547273912d9a3b43040bb90acdd217eedda",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/waffleiron_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 73,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-000.jpg",
+    "proposal_sha256": "72e3b250bfa4da058028b3018646fd9c197b8d457027cb3f80cd1551d98be783",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/waffleiron_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 77,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-000.jpg",
+    "proposal_sha256": "1252f43bee6d19ee3367d50d3cbb384bfc227e99f60d9ff7c0f9b0c1b65e7a0d",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/box_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 89,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-005.jpg",
+    "proposal_sha256": "620d8ecf363aa6e76ff239334004f1bf5a3f5f9f76b77c8bbd0b2f74c792eb9f",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/box_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 72,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-005.jpg",
+    "proposal_sha256": "7b7b0972331cf529a5e549e1b83856d9d5e870181237cf30311266ccceb85780",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/capsulemachine_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 85,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-005.jpg",
+    "proposal_sha256": "a1d54bd9bca3be6a2a968949ef6a3256d569e5799afb62231b32f544a6650fc7",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/capsulemachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 78,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-005.jpg",
+    "proposal_sha256": "b8bc26d5f18e671097fab06bc50400addf42c5f0fbe8c646a05af7bcd027ea0e",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/capsulemachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 86,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213836-005.jpg",
+    "proposal_sha256": "f37bc31c9a111bd067e91b46a0bfa21b54a34d70772e1b0198373393a6cec368",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/ketchup_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 72,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-000.jpg",
+    "proposal_sha256": "30f8c3c8a778e01bbdf47ffd9fd7584cfacb204645f03e8ee6b96ad9867cfad1",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/laptop_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 91,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-000.jpg",
+    "proposal_sha256": "5f00a9810d948a30e55170784d9736705b44dcf6050855cf8d190309e2ad42a2",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/phone_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 78,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-000.jpg",
+    "proposal_sha256": "3962c2a6c4484143092ee430a46934e001d19d17e3a3fea7201b8056bd7e3ec2",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/waffleiron_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 73,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-000.jpg",
+    "proposal_sha256": "b1972edb075cc26db45dc50cb27e8ec8a39fdfef5758370927baad0daabf470a",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/waffleiron_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 90,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-000.jpg",
+    "proposal_sha256": "f7ae886c8e65119bac8df6ca48827e483f195a3801dfc5a9a73e2fb2c209b4eb",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/waffleiron_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-005.jpg",
+    "proposal_sha256": "af3bf0da3c7660b771bad0de4eaf1c41852ed97569b8c427528c6581d3d27cb1",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/box_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 96,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-005.jpg",
+    "proposal_sha256": "ce39eea6876830aa28022593ea811a2bb3466fdf04f2babf8e22bfed5a1ff1f9",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/box_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 83,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-005.jpg",
+    "proposal_sha256": "3285ca007c0b2e32d3b16221554817a88741b2865544c6f97eb58413bcf5a8bb",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/capsulemachine_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 113,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-005.jpg",
+    "proposal_sha256": "a85c6162a342574ee786b1b531a1827231403f9ee474ff1e69f91eaba1a16416",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/capsulemachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 95,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T213945-005.jpg",
+    "proposal_sha256": "7a9818d76f85d68515091a11c8b6846679a815f38079dbff9cc8ad6095f0467b",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/capsulemachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 98,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-000.jpg",
+    "proposal_sha256": "e8809d90cce7f31ea79cbfb935a40b80f920cf6e7bc6e1f1c46af928cd31de07",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/laptop_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 92,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-000.jpg",
+    "proposal_sha256": "6ea3c5321a1c953bf4b46c30c9e7ada77f0f3554e2a98eee5e92d58eb7794cfd",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/microwave_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 97,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-000.jpg",
+    "proposal_sha256": "e8a3601e10cd3a69b4154627320a2d9791d138212f3eb5f282301a9702d901fc",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/notebook_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 110,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-000.jpg",
+    "proposal_sha256": "2d08e72d55a8c7a29e445ea406df8fbbe001f6a13a476eb786b0f8af3693269c",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/phone_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 98,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-000.jpg",
+    "proposal_sha256": "b095bb201c8bcb4040ad885f88662243bd1c31c4ec13803addf4af84c788fa66",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/scissors_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 100,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-005.jpg",
+    "proposal_sha256": "a9cac380bc1821b19897ba693e40c6632d6360da46fe25daaf6096e43724a0be",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/waffleiron_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 90,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-005.jpg",
+    "proposal_sha256": "22a3ef0a133740ed027478c5f705a527e72cacafe1c11f3f6f5fd63be2a3a443",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/waffleiron_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 91,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-005.jpg",
+    "proposal_sha256": "b558d5ad96a389432a117db273c5c4d634c0c7913a35486f8383712560d191b6",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s05/box_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 89,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-005.jpg",
+    "proposal_sha256": "23bb9e1cf5500b2a41e9cddae46ef63a49dd0629d05e023e3c736b9dc1d9296c",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s05/capsulemachine_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 91,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214023-005.jpg",
+    "proposal_sha256": "30cf1abee5aef5266d8314884eaaa79fc2201749248c099da6b8474728ce9f42",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s05/capsulemachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 84,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-000.jpg",
+    "proposal_sha256": "8612f55d85566a75d656ee5de64aa1baec0088fdc30960f4faf4d4f30f7cb5dd",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s05/waffleiron_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 76,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-000.jpg",
+    "proposal_sha256": "6ded58faf03941ca1655fee42097e3045f80de295eb991f66fa9208eb589e0c0",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s05/waffleiron_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 84,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-000.jpg",
+    "proposal_sha256": "bb7a4d6e4ee779c6e820b0b2cdb1bd2bd35999af797386463b1ece3c68397c6b",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/box_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 109,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-000.jpg",
+    "proposal_sha256": "3b8a1ffd17a01d8459da6461f11edca6a88751a71763466c9042f2652d356751",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/box_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 84,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-000.jpg",
+    "proposal_sha256": "87154f6c3197d117187204cddbeffec1c4710a1436778173608d9acd3f979934",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/box_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 83,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-005.jpg",
+    "proposal_sha256": "7874531bdb18f94e0eab7c1cb8a3161d7379b3d21ec38225b2e061cb31afb5f1",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/capsulemachine_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 79,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-005.jpg",
+    "proposal_sha256": "7764e959454119399a07fc4d0c702a67ae5ec49f96a9dd53a2b1288426cdb97a",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/capsulemachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 102,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-005.jpg",
+    "proposal_sha256": "239fc8b7e0fcf2b7f5f57c9b4fdbd9d475bf67d4e96ff533be579781080e85df",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/capsulemachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 87,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-005.jpg",
+    "proposal_sha256": "b8a5d85c9600272161a8f33c43f0e3e673bdb690076fd7fbfa993e16e19961f6",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/ketchup_grab_01_retake2": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 82,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214323-005.jpg",
+    "proposal_sha256": "f1f494f92e6ff0bcc50148a285ff5d77b08bd24d92654aa2d6a4f1de9573b9dc",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/ketchup_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 115,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-000.jpg",
+    "proposal_sha256": "edd6ff2a88aad634bcde58adf5d13ed1869199090dc2eb5b340a350748cc5d48",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/ketchup_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 104,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-000.jpg",
+    "proposal_sha256": "8f1d3a28ee5c92e77568c48178171bec808779d6880b09e173db64e74ee6a4de",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/laptop_use_01_retake": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 86,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-000.jpg",
+    "proposal_sha256": "db0818e918698b21cfeda79199470f3f8ac8661843286c0e71e74169faf0a473",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/laptop_use_02_retake": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 90,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-000.jpg",
+    "proposal_sha256": "c9e650417af6b8577e1a87c466b71fad7bea4cdb7e04df400225f63950e4ab24",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/microwave_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 510,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-000.jpg",
+    "proposal_sha256": "15e09de3c8fc47c14ede7385d2954a5cbf1fb27b39a4faff093b3ac2d5afcb35",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/microwave_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 93,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-005.jpg",
+    "proposal_sha256": "32974ff254c4e508787236978831206396f669663347b54a0400a27dc74c4c5c",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/microwave_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 117,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-005.jpg",
+    "proposal_sha256": "9405a12d2b4a260642b085bbff8b2ea14a36a8f0abfa2df8c4e8158196abec38",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/notebook_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 72,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-005.jpg",
+    "proposal_sha256": "8e88c4222e1489f2f2c50c162278e59450a20e0789c13285af68ec7aa72f317d",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/notebook_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 76,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-005.jpg",
+    "proposal_sha256": "f99d3539f3840006039ea9674d73207d492e386243c89ae725eb1b8c44dc817f",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/phone_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 77,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T214930-005.jpg",
+    "proposal_sha256": "bf1924dedc846d494078a6e3de26d3f9a48b7f238ecce4f763cb8e9f4254e6b9",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/espressomachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 75,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-000.jpg",
+    "proposal_sha256": "10ec7de238f1e235bf7252b15a336f73a4e557a0258cea8d2947d405b14b6ffc",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/espressomachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-000.jpg",
+    "proposal_sha256": "afdb24bdee6aa03e819b75db64301c27d18849688194cef56a4453b52cdc4e40",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/espressomachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 98,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-000.jpg",
+    "proposal_sha256": "d4fb6e6227084707db037a57cdcb3a6aa3b2b8203083f0aa7ff81e8433997846",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/espressomachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 85,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-000.jpg",
+    "proposal_sha256": "f7f0db8b2da655e8b14c15f5f7d8eec2a6daf74ec1d1fd953781d83065f61ba0",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/ketchup_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 82,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-000.jpg",
+    "proposal_sha256": "4410133df85da9721805e0464cc709691a68d570941b62538523465470e9410d",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/ketchup_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 93,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-005.jpg",
+    "proposal_sha256": "a5db8986aefbe702befbcccf6720e1b1857b23a4c13d74e6945577426a7a729b",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/microwave_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 84,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-005.jpg",
+    "proposal_sha256": "ae6933941b8d8823a3a14c360e57ccf7a7dae4fedeab14263e0165d2fede80aa",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/microwave_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 97,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-005.jpg",
+    "proposal_sha256": "59edfe92eef4f13e035594dbcac8b332a82227b96101b57e50aaf6aa9c9daa05",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/microwave_use_01_retake": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 76,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-005.jpg",
+    "proposal_sha256": "67e93d7a2ce61687179a7ab565a6c8433a55c5db91bae4252e0583ad538d4009",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/microwave_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 76,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215359-005.jpg",
+    "proposal_sha256": "0b49c18cd9d6c0886134f77f7334300c9b2dcb79f21ebbdb4d27a1b75f94e593",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s02/scissors_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 98,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-000.jpg",
+    "proposal_sha256": "0b46d29899a7b39153251b7be869dced27b465475cb2a71cfe63cd62a7807867",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/espressomachine_use_01_retake": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 81,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-000.jpg",
+    "proposal_sha256": "cd7a7acda7eb4b604a0d8bf1d726d7c222049614319b3dc18300dcf0da2dfea8",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/espressomachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 84,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-000.jpg",
+    "proposal_sha256": "d7b1fb0ad34a1f00fd194f99d37baeb498ddc32fd521baacaf93b1078a63180d",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s05/espressomachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 668,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-000.jpg",
+    "proposal_sha256": "a19eb33afc6363a935a4e8daabbb01431e1dbbd77e4c8517a81c98cbf2185446",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/espressomachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 90,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-000.jpg",
+    "proposal_sha256": "d45835849fd85285c183a3ec02d2496bf7fcb03e61bb8bda599c8f752b688afe",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/espressomachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 75,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-005.jpg",
+    "proposal_sha256": "2004c874a28243b0d325f5a06fef94ba450cfb4e9ff93d621a06ae6290c734fb",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/espressomachine_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 77,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-005.jpg",
+    "proposal_sha256": "664ffe7636e2bfde6179d064a80ca43c16322a355b38bc90f059258eb4be7c80",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/espressomachine_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 83,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-005.jpg",
+    "proposal_sha256": "80295114dbf2914f1d5c158ed5c5bd4277b3febac75f75327efeeffe699e1092",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/phone_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 91,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-005.jpg",
+    "proposal_sha256": "76e24f62ef72018f2bc4f074f9adc80dcc3a73cf8e7b72276963fe442cc9c5b3",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/phone_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 85,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215841-005.jpg",
+    "proposal_sha256": "2eeeeed18fcad862b476946689cc3f84ef1c119d4dd830f2f5fbe46dd81ea7fa",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/scissors_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 78,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-000.jpg",
+    "proposal_sha256": "4ca29ebe143c407ed9d568392ab6bc914a35f50ce03d1e793d52f4d6b92cbea2",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/scissors_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 78,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-000.jpg",
+    "proposal_sha256": "081c4c695d4d0c7b1e08f27eb30431b1214c7e7dccd55414a50a78ed39504092",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/waffleiron_grab_01_retake": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 87,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-000.jpg",
+    "proposal_sha256": "2e18d97aeb73219a16737bcc42740e5ce10b50893ec150ba571586edca6012c0",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/waffleiron_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 84,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-000.jpg",
+    "proposal_sha256": "b21c3788a39791d977765f7a2c63a0e62c11dd40151de72b5ba24e093b896bcf",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/waffleiron_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 88,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-000.jpg",
+    "proposal_sha256": "cf8950f23cc083231325fea73478baa371cd7c0be241ebe362e1f4d31c085e5c",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/waffleiron_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 73,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-005.jpg",
+    "proposal_sha256": "a11895020396fd08413b418f1128dc68ee167801f31ef215337d78ce459483c0",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/waffleiron_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 84,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-005.jpg",
+    "proposal_sha256": "99669a776c7f55e486f59533894c82368c5749d748e783de6fd5d8c016eb121e",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/box_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 88,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-005.jpg",
+    "proposal_sha256": "c37f3e1e9a74fc8dffacf5c383e586b9abcb3806b2188e3494447010153f152f",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/box_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 91,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-005.jpg",
+    "proposal_sha256": "330b986177d571732ad8bd371f370b351ba4d876f8bc97156ef675bf6fd821fb",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/capsulemachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 92,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T215946-005.jpg",
+    "proposal_sha256": "73141172386ece2af75a523e80985a98c44712cd53f4d17238dc3b920f874eaa",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/capsulemachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 93,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-000.jpg",
+    "proposal_sha256": "7ac7740a8dbcf0e1c3620331447a5f6eb1b670dee9ad619f21ce4dffbcb62daf",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/espressomachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-000.jpg",
+    "proposal_sha256": "7626a83ddb3c48a35233731b19ebc1508bea6cbc98ecbd795755cc8fe875a7c6",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/espressomachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-000.jpg",
+    "proposal_sha256": "849c498aa0f517bdb494449e4f876890d3a302395bca98309bb05fef78faa366",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/laptop_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 91,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-000.jpg",
+    "proposal_sha256": "a5cc84f631af4ff015adf86f76eca05b90f5465c29291edfc2e527c942e5738c",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/microwave_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 81,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-000.jpg",
+    "proposal_sha256": "9ec5eb72e47848113b70c0234551467f748d56882f70e75195f8eccbd7775e9a",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/phone_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 111,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-005.jpg",
+    "proposal_sha256": "b600026af013bdfcc5e16ea34329d3811ccdca758041c50ce00b0a9dc5f43ebb",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/scissors_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 93,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-005.jpg",
+    "proposal_sha256": "629d2e3c440a936616869f52d71ee679d8c15122fef7e58d333d673f426eaf8b",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/waffleiron_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 98,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-005.jpg",
+    "proposal_sha256": "67f98344537dfbc7fe03f9342530aea1fcd5fcd326b203133be44d794cd02cb9",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/waffleiron_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 87,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-005.jpg",
+    "proposal_sha256": "c821b0505af1e2e8543a3a4017f997d480680ef49195496bb124b5c5b774018a",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/waffleiron_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 106,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220020-005.jpg",
+    "proposal_sha256": "5f983924bf89e2b64fb7ee8924010194ce6b88c68484fcd91e58041798029590",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/box_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 97,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-000.jpg",
+    "proposal_sha256": "e4428d7b70e6f8cc7c03ca58c8797a78bd4e09aa284a760c88d55e29d860b3a3",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/box_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 102,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-000.jpg",
+    "proposal_sha256": "748e968f4cfd52cb207a1f504a3dd45ced3696b651ba5b4a081d3d1e675d8460",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/box_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 96,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-000.jpg",
+    "proposal_sha256": "c819524569a170c78fdbf3533308076910f8a40c1944afeca39de60689488bf8",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/capsulemachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 77,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-000.jpg",
+    "proposal_sha256": "937c6c77588c2606766435d0c9924d7340a566fdba33c5472f28d04456a1a0c9",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/capsulemachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 97,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-000.jpg",
+    "proposal_sha256": "2b0c85bf3aae47722c654fe39bd63349a20bf6f86f1964e5da7c40b985188b2a",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/capsulemachine_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 75,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-005.jpg",
+    "proposal_sha256": "79207d6b5b18f7a12cf562aa9e4af56c81a5fc2ac4c34761087ad39323273237",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/capsulemachine_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-005.jpg",
+    "proposal_sha256": "41e4d38b0b42d4f5ae2548e544382453872b293074721717b2c0fc1b64881f77",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/espressomachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-005.jpg",
+    "proposal_sha256": "29fdbdc67d90dd1f362fb8cc2474568f6071e8de82f53fd6dbb8f0ec7c16ccaf",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/espressomachine_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 76,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-005.jpg",
+    "proposal_sha256": "3d69519f0f26f1ef8c8a6666c2b5dd2296f61d3c64c14d54a61760323e345cc8",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/ketchup_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 76,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220055-005.jpg",
+    "proposal_sha256": "78f6b39ddd6c71ebfdfca963e62ea459d1fa45db1f071c71273dbb3d310a2235",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/ketchup_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-000.jpg",
+    "proposal_sha256": "2d6d058f63afaf2d643140860a980bb91390c4204cfaa15c2006fe3675834a4b",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/ketchup_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 79,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-000.jpg",
+    "proposal_sha256": "56634abb8b463fbb2d4a4bda32692d98c933b8d48c9bfdfdb14dbb11c842261d",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/ketchup_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 79,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-000.jpg",
+    "proposal_sha256": "8165aab751f20475bff7d3949fcef89195ee7d41f624a988ed630fed4cbab875",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/laptop_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 120,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-000.jpg",
+    "proposal_sha256": "6d006689ec371b617413138e1da6b63075db3103fb920343506c29c4f763e10e",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/laptop_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 79,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-000.jpg",
+    "proposal_sha256": "5198ff4628b71f7c8993fc62014ade800c97a04df85a826c9e6740c3fd7032fa",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/laptop_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 100,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-005.jpg",
+    "proposal_sha256": "27645c9716195d4d88ec262fd5ed5caace1c3a189f79a7a7468edc03de80f9b1",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/laptop_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 94,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-005.jpg",
+    "proposal_sha256": "9f0d6a1c05627c0eca139fe2870290c9b28ab0cdc43e40c6a3a09ff14203083c",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/notebook_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 82,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-005.jpg",
+    "proposal_sha256": "32413fb3cdc963e5fab7579aa99422a127cc128ccdc3a890f4c26096e604a15d",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/notebook_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 85,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-005.jpg",
+    "proposal_sha256": "2ab655ce74a7b79614e126e596ed8519c9d642eb0a04fd1997260403ab9c65f2",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/notebook_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 83,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220240-005.jpg",
+    "proposal_sha256": "8ba6419fa3ec7714f7c5d9920e914ef2add75017ff1effca83b0f6864b916de7",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/notebook_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 105,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-000.jpg",
+    "proposal_sha256": "ce52fd2d2a1b99fcc8a1eabd7cb2789379fae0c64b35024378839dc0b150cbed",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/phone_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 105,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-000.jpg",
+    "proposal_sha256": "797667ce1a183986727cc6c40be9a90abb67d2c50debcc47703cf2be35cab9f9",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/phone_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 81,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-000.jpg",
+    "proposal_sha256": "bdf3655955402296283a8bf838fddd29cf2fe1b8d23ea40fb2ffe5fd20f8742a",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/phone_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 79,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-000.jpg",
+    "proposal_sha256": "efee02a0b28c10e954ce71883c3a6f9c2f85000b1b9fcc461810086624770829",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/phone_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 82,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-000.jpg",
+    "proposal_sha256": "76e46407d83e390009649d6b3f06a7e0e0fb86c044fabb192f02d55f0ffa59ae",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/scissors_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 83,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-005.jpg",
+    "proposal_sha256": "f9e79c4dabfbc5a70ab6292e62cc4dd3a506ae41c7966b0738b306160a5b189e",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/scissors_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 110,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-005.jpg",
+    "proposal_sha256": "660989b1f664526b40e17fbf4744a1eb3b7db460c4679cd8b956158e89325637",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/scissors_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 95,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-005.jpg",
+    "proposal_sha256": "5a9a5eb9259ed004f2133dffc2cfe6b9e410838aebb6c5cb974978d240542569",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/waffleiron_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 103,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-005.jpg",
+    "proposal_sha256": "186c95d10da7e617587b0143daaa8b60e1e3b2c9db38c7b6d6ca230f40fbcbe6",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/waffleiron_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 126,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220304-005.jpg",
+    "proposal_sha256": "91ed3f308acf7415ce1ea3b7fe13dfe682de80979ac2904bf954aeea34f508a8",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/capsulemachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 82,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-000.jpg",
+    "proposal_sha256": "842df53430ee33f55839f81d2a23c9ad6262bf4c5d9f5d0f852a25d220f4fab2",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/capsulemachine_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 79,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-000.jpg",
+    "proposal_sha256": "ca9118921261be204db39ff30c49c5dc4460b352c8963110ee23cc2a4e28fe57",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/capsulemachine_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 81,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-000.jpg",
+    "proposal_sha256": "3191f125f643cc183cfe9b0a92d7d52190e28407aa4e1084275907e7361fdb27",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/espressomachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 69,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-000.jpg",
+    "proposal_sha256": "75a6f01adde7e3593611e1146f617a98aa432857aca430cb3728a4c8d807382f",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/espressomachine_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 74,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-000.jpg",
+    "proposal_sha256": "230015c0d6ca0b4107871816494555d76383d8dd421f2113b4693dcc3f422c68",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/espressomachine_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 73,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-005.jpg",
+    "proposal_sha256": "dbe29381ebcd4e4329a6144140314eaac58e1fec361e62c0cdb12ddb4c5b56c2",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/ketchup_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 74,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-005.jpg",
+    "proposal_sha256": "94336bf9ea7558819356122d7f0bc4a57b1ca2359b617f54ad6d23b10c684348",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/ketchup_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 78,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-005.jpg",
+    "proposal_sha256": "e6d6a83552c6216144d60630203746a694db5ba181f8ecf225059a91b1efe3c0",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/ketchup_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 76,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-005.jpg",
+    "proposal_sha256": "fc50b575222351817b84f0ddf86562bedd056c35807e6cdff85a8bcc254f8b48",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/ketchup_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 74,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220337-005.jpg",
+    "proposal_sha256": "ff26ccb20355332c892931f7c0b71f96e98d07262d10228bd4916320cf291b75",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/laptop_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 76,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220409-000.jpg",
+    "proposal_sha256": "65ad883b9dad26e71697d5cd7a39b7682fb6aa993997412e08585a833112a273",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/laptop_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 77,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220409-000.jpg",
+    "proposal_sha256": "d9ff7bbd5d1220f4edda4eb1391dcd1a960933bdf40e8682beb76436206e7268",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/laptop_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 67,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220409-000.jpg",
+    "proposal_sha256": "c674afc84af8d753e0d774538ddd9e7f38356f5a22f8f3120ceaa521d13d08bd",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/laptop_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 73,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220409-000.jpg",
+    "proposal_sha256": "1e16ab9f47b6a92e0852ca5c504255879500f5850190d7be0766efd7fcda0a51",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/notebook_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220409-000.jpg",
+    "proposal_sha256": "2fd46a653170f217c278fbf396d649be02a87a1771ff05343ad4ad46392df59e",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/notebook_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 83,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220409-005.jpg",
+    "proposal_sha256": "97ddc0a72148beb6c87b1459764789aaf7b2fb30bdce093ba39a19bb823def35",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/waffleiron_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 86,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220409-005.jpg",
+    "proposal_sha256": "7d76a0402639e36075ef3667c4aa6135eebb7b771541728f3cf7ba04b4268182",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/waffleiron_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 76,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220409-005.jpg",
+    "proposal_sha256": "797d749c463b42dac29a064bdbe156487307762e57160c0d2a14e09e67e043f9",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/waffleiron_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 75,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-000.jpg",
+    "proposal_sha256": "4f58a0b976f3a030baef8bd428e4eb8eec77314b2693a11d3b0ea6552ab8906e",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/box_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 103,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-000.jpg",
+    "proposal_sha256": "5a2378b2e41d0c0b26c82fbb7b434ffbab02df6f22433f57b56d81cedb5d5df5",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/capsulemachine_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 89,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-000.jpg",
+    "proposal_sha256": "ef1f9ae8dbf70a933d22b6a7da74682aebf753add80779cb213dc86fa470bbad",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/capsulemachine_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 82,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-000.jpg",
+    "proposal_sha256": "a92d714820ede466333921b9cc386c8b64abafb72b910a21617d20cdd9cc365b",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/ketchup_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 83,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-000.jpg",
+    "proposal_sha256": "a293228d68ca3bf4b53945d29aad4a311d934c79a2a552962ebc04d95b0246db",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/ketchup_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 81,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-005.jpg",
+    "proposal_sha256": "23c9eccc5818cb30126ac220358dcc6a5ff404d90af2b297b811b5ba8a9cf017",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/ketchup_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 73,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-005.jpg",
+    "proposal_sha256": "44a70337bb45928947801c905e302e3e595b52b41d027526879ca05f627f2114",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/laptop_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-005.jpg",
+    "proposal_sha256": "17e0365b3f89ac3d553a7e3f9667f289f5bf75c3361220b7af8c1d9dcce891e7",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/laptop_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 117,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-005.jpg",
+    "proposal_sha256": "87983e1927eb6318a21072c54914f16d9dddda0257044b5447908f131b125c2d",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/notebook_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 106,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220439-005.jpg",
+    "proposal_sha256": "a20f44a21c9fd051536f4ac00d2607fcd090fb85a44fd302395580cd5db9312b",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/notebook_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 86,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220527-000.jpg",
+    "proposal_sha256": "fd1823ea591f3114b73473050275990d9325e2b970ba6cfedfe0df74f56866df",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/phone_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 75,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220527-000.jpg",
+    "proposal_sha256": "8ccc3e8c48a102c3564edf3f182f56d5c607190f911842beea396dc2f3375d3e",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/phone_use_01_retake": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 90,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220527-000.jpg",
+    "proposal_sha256": "78019eb6784d303d1e6c7c9b6ea246133055dc44d60ce2bda62854c93acb38a0",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/phone_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 113,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220527-000.jpg",
+    "proposal_sha256": "6a585db6e3e84b2aa0f94f392ed8ebf8e53979d35a22780ba539f8bff64bab77",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/scissors_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 78,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220527-000.jpg",
+    "proposal_sha256": "1f6e3c359094111be4ee115d66377b6ed72cab09096ad20e99ffdf7d1b168bd0",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/waffleiron_grab_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 88,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220527-005.jpg",
+    "proposal_sha256": "c0fc1569e358cf90692eb207254bb51877dd24455b3bcb3aadd31c9e2fb000af",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/waffleiron_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 82,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220527-005.jpg",
+    "proposal_sha256": "564e905925007285d1c5c6fbb5db7cf7a503738c6c595b37871dc9bd2328ba6f",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s10/waffleiron_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 89,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220527-005.jpg",
+    "proposal_sha256": "68f4ae8f351bc0f2c97c2d97d26142d7bb01394725803a4adf4195db75590310",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s01/microwave_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 579,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-000.jpg",
+    "proposal_sha256": "bb2fa249f3f37390a34c3a07b9104e0be7683d967c1b9014b737b0dd0e6f0795",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s04/microwave_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 765,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-000.jpg",
+    "proposal_sha256": "043bc7497427fee494d8787e11b963f2724cba01cd348c7236a8e7ff28ef9e62",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s06/notebook_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 82,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-000.jpg",
+    "proposal_sha256": "e19511e1dd4f3635e2731984682665f753fa3d04627a323aa88d5267cd9e6558",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s07/microwave_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 79,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-000.jpg",
+    "proposal_sha256": "124bca0cac6f6a137154e48487103392b86b48e08db5d8107b4acb5154c0e3d4",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/microwave_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 74,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-000.jpg",
+    "proposal_sha256": "d64a1b79702e78582046205b6a20e9cf13ed69c7c2b4c5c6bc93207f5e64cb27",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/microwave_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 91,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-005.jpg",
+    "proposal_sha256": "27ff65f3419a3994531394ddf6822a2fe7bf152ddd23866f80a57470649ffd74",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/microwave_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 91,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-005.jpg",
+    "proposal_sha256": "4f13a2aaca20f1338f9554c0567b5b5db6d74c080c5847060a1a4099304ac736",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/microwave_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 87,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-005.jpg",
+    "proposal_sha256": "c130d22d756a28798ba64cd0ead0fd5550e03ff715d745102d3c340d7b188f88",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/microwave_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 72,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-005.jpg",
+    "proposal_sha256": "8c2a8fc28788161616770e3e4133560e8b4a2f8855ad4e44992f682238e7acb1",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/microwave_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 78,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T220948-005.jpg",
+    "proposal_sha256": "d814e7f3e04006ba6d28d4361ac1607ac560c461cb9955e3fec2cc11fef872f6",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/notebook_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T221015-000.jpg",
+    "proposal_sha256": "f4b2d62fa9abd93f98ee1e586938ba889a98c8011216e423428ebb2fced68250",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/notebook_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 84,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T221015-000.jpg",
+    "proposal_sha256": "1a2229dbfcdc30ff99c77a4d0bb0510f1900680afaf9bfe090cb586e006ccb16",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/phone_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T221015-000.jpg",
+    "proposal_sha256": "83254c0433686e9c46eb0f884f55e9c08b31f489bbfcf092558566b5c6413641",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/phone_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 83,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T221015-000.jpg",
+    "proposal_sha256": "910047266a3fe9c8a348b70c9d40dac8d73d2616c6de3c69c80a3a8464ed77eb",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/scissors_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 89,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T221015-000.jpg",
+    "proposal_sha256": "c7fb5a164bcfd87b5afbd488d7bd27f5360e8a369a7560db1682c7ec0ec4d53b",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/scissors_use_02": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 81,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T221015-005.jpg",
+    "proposal_sha256": "f6c8dc8d0cea23161d9c966ea73697b018f64218d43e6d9a9e476c5a0ef15800",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/scissors_use_04": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 80,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T221015-005.jpg",
+    "proposal_sha256": "0e20a32648a8d3fd28a15f92b2e94890357acf36b9173050d68231b0e3a90913",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s09/waffleiron_use_01": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 81,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T221015-005.jpg",
+    "proposal_sha256": "fde8beaf96956d28c1c2641ad015f7065c65f50687483bded187fa3309c73bbf",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  },
+  "s08/waffleiron_use_03": {
+    "status": "reference alignment visually reviewed; temporal review pending",
+    "source_frame": 83,
+    "reviewed_cameras": [
+      1,
+      3,
+      4,
+      8
+    ],
+    "evidence": "outputs/scaled-data/reference-review-sheets/reviewed/20261123T221148-000.jpg",
+    "proposal_sha256": "15eb0d4ed16b48ac5713e836b899c2cb11a1a19b538f7f8e72b1b2fdea7fbcf2",
+    "note": "Visible support-box edges align in side and overhead views. Occluded edges checked against other views; no claim of static placement across the sequence."
+  }
+}

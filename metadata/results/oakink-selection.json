@@ -1,0 +1,639 @@
+[
+  {
+    "sequence": "A01001_0001_0000/2021-09-26-19-59-58",
+    "source_frame": 16,
+    "side": "right",
+    "object": "A01001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "A01001_0001_0000/2021-09-26-19-59-58",
+    "source_frame": 16,
+    "side": "right",
+    "object": "A01001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "A01001_0001_0000/2021-09-26-19-59-58",
+    "source_frame": 16,
+    "side": "right",
+    "object": "A01001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "A01001_0001_0000/2021-09-26-19-59-58",
+    "source_frame": 16,
+    "side": "right",
+    "object": "A01001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "A01001_0002_0000/2021-09-26-20-00-29",
+    "source_frame": 53,
+    "side": "right",
+    "object": "A01001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "A01001_0002_0000/2021-09-26-20-00-29",
+    "source_frame": 53,
+    "side": "right",
+    "object": "A01001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "A01001_0002_0000/2021-09-26-20-00-29",
+    "source_frame": 53,
+    "side": "right",
+    "object": "A01001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "A01002_0002_0000/2021-09-27-13-16-46",
+    "source_frame": 71,
+    "side": "right",
+    "object": "A01002",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "A01002_0002_0000/2021-09-27-13-16-46",
+    "source_frame": 71,
+    "side": "right",
+    "object": "A01002",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "A01002_0002_0000/2021-09-27-13-16-46",
+    "source_frame": 71,
+    "side": "right",
+    "object": "A01002",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "A01002_0002_0000/2021-09-27-13-16-46",
+    "source_frame": 71,
+    "side": "right",
+    "object": "A01002",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "A01005_0001_0000/2021-09-26-19-53-01",
+    "source_frame": 78,
+    "side": "right",
+    "object": "A01005",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "A01005_0001_0000/2021-09-26-19-53-01",
+    "source_frame": 78,
+    "side": "right",
+    "object": "A01005",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "A01005_0001_0000/2021-09-26-19-53-01",
+    "source_frame": 78,
+    "side": "right",
+    "object": "A01005",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "A15027_0004_0007_0008/2021-10-03-14-37-35",
+    "source_frame": 80,
+    "side": "right",
+    "object": "A15027",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "A15027_0004_0007_0008/2021-10-03-14-37-35",
+    "source_frame": 80,
+    "side": "right",
+    "object": "A15027",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "A15027_0004_0007_0008/2021-10-03-14-37-35",
+    "source_frame": 80,
+    "side": "right",
+    "object": "A15027",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "A15027_0004_0007_0008/2021-10-03-14-37-35",
+    "source_frame": 80,
+    "side": "right",
+    "object": "A15027",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "A15027_0004_0008_0007/2021-10-03-14-38-00",
+    "source_frame": 57,
+    "side": "right",
+    "object": "A15027",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "A15027_0004_0008_0007/2021-10-03-14-38-00",
+    "source_frame": 57,
+    "side": "right",
+    "object": "A15027",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "A15027_0004_0008_0007/2021-10-03-14-38-00",
+    "source_frame": 57,
+    "side": "right",
+    "object": "A15027",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "A15027_0004_0008_0007/2021-10-03-14-38-00",
+    "source_frame": 57,
+    "side": "right",
+    "object": "A15027",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "A15027_0004_0008_0007/2021-10-03-14-38-00",
+    "source_frame": 49,
+    "side": "right",
+    "object": "A15027",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "A15027_0004_0008_0007/2021-10-03-14-38-00",
+    "source_frame": 49,
+    "side": "right",
+    "object": "A15027",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "A15027_0004_0008_0007/2021-10-03-14-38-00",
+    "source_frame": 49,
+    "side": "right",
+    "object": "A15027",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "C03001_0001_0007/2021-10-03-14-13-53",
+    "source_frame": 46,
+    "side": "right",
+    "object": "C03001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "C03001_0001_0007/2021-10-03-14-13-53",
+    "source_frame": 46,
+    "side": "right",
+    "object": "C03001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "C03001_0001_0007/2021-10-03-14-13-53",
+    "source_frame": 46,
+    "side": "right",
+    "object": "C03001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "C03001_0001_0007/2021-10-03-14-13-53",
+    "source_frame": 46,
+    "side": "right",
+    "object": "C03001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "C22001_0001_0010/2021-10-04-15-17-39",
+    "source_frame": 74,
+    "side": "right",
+    "object": "C22001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "C22001_0001_0010/2021-10-04-15-17-39",
+    "source_frame": 74,
+    "side": "right",
+    "object": "C22001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "C22001_0001_0010/2021-10-04-15-17-39",
+    "source_frame": 74,
+    "side": "right",
+    "object": "C22001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "C22001_0001_0010/2021-10-04-15-17-39",
+    "source_frame": 74,
+    "side": "right",
+    "object": "C22001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-01",
+    "source_frame": 113,
+    "side": "right",
+    "object": "C22001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-01",
+    "source_frame": 113,
+    "side": "right",
+    "object": "C22001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-01",
+    "source_frame": 113,
+    "side": "right",
+    "object": "C22001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-01",
+    "source_frame": 113,
+    "side": "right",
+    "object": "C22001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-01",
+    "source_frame": 128,
+    "side": "right",
+    "object": "C22001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-01",
+    "source_frame": 128,
+    "side": "right",
+    "object": "C22001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-01",
+    "source_frame": 128,
+    "side": "right",
+    "object": "C22001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-01",
+    "source_frame": 128,
+    "side": "right",
+    "object": "C22001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-32",
+    "source_frame": 139,
+    "side": "right",
+    "object": "C22001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "C22001_0004_0009_0010/2021-10-04-15-18-32",
+    "source_frame": 139,
+    "side": "right",
+    "object": "C22001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 38,
+    "side": "right",
+    "object": "O03001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 38,
+    "side": "right",
+    "object": "O03001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 38,
+    "side": "right",
+    "object": "O03001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 38,
+    "side": "right",
+    "object": "O03001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 148,
+    "side": "right",
+    "object": "O03001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 148,
+    "side": "right",
+    "object": "O03001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 148,
+    "side": "right",
+    "object": "O03001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 148,
+    "side": "right",
+    "object": "O03001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 120,
+    "side": "right",
+    "object": "O03001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 120,
+    "side": "right",
+    "object": "O03001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 120,
+    "side": "right",
+    "object": "O03001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "O03001_0004_0007_0008/2021-10-03-14-07-39",
+    "source_frame": 120,
+    "side": "right",
+    "object": "O03001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "O03001_0004_0008_0007/2021-10-03-14-08-10",
+    "source_frame": 86,
+    "side": "right",
+    "object": "O03001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "O03001_0004_0008_0007/2021-10-03-14-08-10",
+    "source_frame": 86,
+    "side": "right",
+    "object": "O03001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "O03001_0004_0008_0007/2021-10-03-14-08-10",
+    "source_frame": 86,
+    "side": "right",
+    "object": "O03001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "O03001_0004_0008_0007/2021-10-03-14-08-10",
+    "source_frame": 86,
+    "side": "right",
+    "object": "O03001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "S10001_0002_0000/2021-09-28-11-39-22",
+    "source_frame": 38,
+    "side": "right",
+    "object": "S10001",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "S10001_0002_0000/2021-09-28-11-39-22",
+    "source_frame": 38,
+    "side": "right",
+    "object": "S10001",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "S10001_0002_0000/2021-09-28-11-39-22",
+    "source_frame": 38,
+    "side": "right",
+    "object": "S10001",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "S10001_0002_0000/2021-09-28-11-39-22",
+    "source_frame": 38,
+    "side": "right",
+    "object": "S10001",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "S10002_0001_0000/2021-09-28-11-44-13",
+    "source_frame": 81,
+    "side": "right",
+    "object": "S10002",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "S10002_0001_0000/2021-09-28-11-44-13",
+    "source_frame": 81,
+    "side": "right",
+    "object": "S10002",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "S10002_0001_0000/2021-09-28-11-44-13",
+    "source_frame": 81,
+    "side": "right",
+    "object": "S10002",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "S10002_0001_0000/2021-09-28-11-44-13",
+    "source_frame": 81,
+    "side": "right",
+    "object": "S10002",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "S10011_0001_0000/2021-09-28-11-22-58",
+    "source_frame": 61,
+    "side": "right",
+    "object": "S10011",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "S10011_0001_0000/2021-09-28-11-22-58",
+    "source_frame": 61,
+    "side": "right",
+    "object": "S10011",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "S10011_0001_0000/2021-09-28-11-22-58",
+    "source_frame": 61,
+    "side": "right",
+    "object": "S10011",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "S10011_0001_0000/2021-09-28-11-22-58",
+    "source_frame": 61,
+    "side": "right",
+    "object": "S10011",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "S10018_0002_0000/2021-09-28-11-26-01",
+    "source_frame": 40,
+    "side": "right",
+    "object": "S10018",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "S10018_0002_0000/2021-09-28-11-26-01",
+    "source_frame": 40,
+    "side": "right",
+    "object": "S10018",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "S10018_0002_0000/2021-09-28-11-26-01",
+    "source_frame": 40,
+    "side": "right",
+    "object": "S10018",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "S10018_0002_0000/2021-09-28-11-26-01",
+    "source_frame": 40,
+    "side": "right",
+    "object": "S10018",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "Y03021_0003_0000/2021-10-03-15-18-13",
+    "source_frame": 91,
+    "side": "right",
+    "object": "Y03021",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "Y03021_0003_0000/2021-10-03-15-18-13",
+    "source_frame": 91,
+    "side": "right",
+    "object": "Y03021",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "Y03021_0003_0000/2021-10-03-15-18-13",
+    "source_frame": 91,
+    "side": "right",
+    "object": "Y03021",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "Y03021_0003_0000/2021-10-03-15-18-13",
+    "source_frame": 91,
+    "side": "right",
+    "object": "Y03021",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "Y27035_0002_0000/2021-10-09-13-11-13",
+    "source_frame": 70,
+    "side": "right",
+    "object": "Y27035",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "Y27035_0002_0000/2021-10-09-13-11-13",
+    "source_frame": 70,
+    "side": "right",
+    "object": "Y27035",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "Y27035_0002_0000/2021-10-09-13-11-13",
+    "source_frame": 70,
+    "side": "right",
+    "object": "Y27035",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "Y27035_0002_0000/2021-10-09-13-11-13",
+    "source_frame": 70,
+    "side": "right",
+    "object": "Y27035",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "Y29040_0001_0000/2021-10-09-13-13-48",
+    "source_frame": 62,
+    "side": "right",
+    "object": "Y29040",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "Y29040_0001_0000/2021-10-09-13-13-48",
+    "source_frame": 62,
+    "side": "right",
+    "object": "Y29040",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "Y29040_0001_0000/2021-10-09-13-13-48",
+    "source_frame": 62,
+    "side": "right",
+    "object": "Y29040",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "Y29040_0001_0000/2021-10-09-13-13-48",
+    "source_frame": 62,
+    "side": "right",
+    "object": "Y29040",
+    "camera": "south_west_color"
+  },
+  {
+    "sequence": "Y29040_0003_0000/2021-10-09-13-14-56",
+    "source_frame": 73,
+    "side": "right",
+    "object": "Y29040",
+    "camera": "north_east_color"
+  },
+  {
+    "sequence": "Y29040_0003_0000/2021-10-09-13-14-56",
+    "source_frame": 73,
+    "side": "right",
+    "object": "Y29040",
+    "camera": "south_east_color"
+  },
+  {
+    "sequence": "Y29040_0003_0000/2021-10-09-13-14-56",
+    "source_frame": 73,
+    "side": "right",
+    "object": "Y29040",
+    "camera": "north_west_color"
+  },
+  {
+    "sequence": "Y29040_0003_0000/2021-10-09-13-14-56",
+    "source_frame": 73,
+    "side": "right",
+    "object": "Y29040",
+    "camera": "south_west_color"
+  }
+]

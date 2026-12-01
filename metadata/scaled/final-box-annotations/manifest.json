@@ -1,0 +1,2630 @@
+{
+  "status": "complete box geometry export",
+  "scope": "52 reused user-approved pilot annotations; 210 new assistant visual temporal reviews. Not every native frame inspected. Tracking uncertainty flags preserved for downstream selection.",
+  "excluded_sequences": {
+    "s01/capsulemachine_use_01": "User excluded due to separately manipulated wooden cup; 2026-11-24."
+  },
+  "training_targets_generated": false,
+  "sequences": [
+    {
+      "sequence": "s01/box_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "8c300dcb63279cde62284860ece8db779b7eea3c86273d382db50de7ba393315",
+      "first": 1,
+      "last": 732,
+      "keyframes": 24,
+      "uncertainty_flags": 2
+    },
+    {
+      "sequence": "s01/box_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "66738a2ff2fee11fa51ce0e631e0f388b6facecdc1f37855698ec47be02087d4",
+      "first": 1,
+      "last": 889,
+      "keyframes": 13,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/box_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "6c873d815a08efbef65bda1cde6cbe9b45366c208c27000c3ed215c8e1869548",
+      "first": 1,
+      "last": 729,
+      "keyframes": 29,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/capsulemachine_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3223f6c7b3b091290acc88c7622e0380333d166ef8ace0d8797e29641f915978",
+      "first": 1,
+      "last": 559,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/capsulemachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "5f3df98f7dc08b1a47c863f1b8742bef16d1ae78af2d32fb118e5c8c8ff953e2",
+      "first": 1,
+      "last": 600,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/espressomachine_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "d6450a2ae647b7367c08829db001c7a57b6697cac4e94e2008b5a205664ec4b2",
+      "first": 1,
+      "last": 663,
+      "keyframes": 4,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/espressomachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "14d1b656a357d8b599e506389c0b3bb304dd3d19acca6264c091d3b09e004643",
+      "first": 1,
+      "last": 617,
+      "keyframes": 10,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/espressomachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "2cb36e90ecedf490f0340e5b60f6f4bf0b98ff8f4967023066bb5cca0c0bf69f",
+      "first": 1,
+      "last": 659,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/ketchup_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "df07a036b673c6fc4e26de6c5afa1300a257a1d98b5d8757a3c9296409d3383a",
+      "first": 1,
+      "last": 654,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/ketchup_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "ce9eadb68823cd95d1239d5543be461b6d950e996d587c580cdfad4da7d7215d",
+      "first": 1,
+      "last": 697,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/ketchup_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "947eae9171076c0269b98d8fd3a6b45b9d4cf6b2cb7e70a6482a64038470c150",
+      "first": 1,
+      "last": 769,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/laptop_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "2e9551ef4dbdbddb58f18322cacfa54e7c8a4edaa695e7d5f58877c9adefb3d6",
+      "first": 1,
+      "last": 635,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/laptop_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "83df307010f97d6589157d63ba187a10c2d03c444743668fe73122de4f8847f7",
+      "first": 1,
+      "last": 653,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/laptop_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "c1c9b630c934567e4622cfd6905f1283c94775ad47f3fc675503d4832dcd04f9",
+      "first": 1,
+      "last": 742,
+      "keyframes": 6,
+      "uncertainty_flags": 3
+    },
+    {
+      "sequence": "s01/laptop_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "4905a18dbfd04e449b64175dec1eb892e6c39d41575f72b30a85146e88b55a11",
+      "first": 1,
+      "last": 776,
+      "keyframes": 23,
+      "uncertainty_flags": 4
+    },
+    {
+      "sequence": "s01/laptop_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "d1a5bbdfe9797aaf87b613ad56cd8aa0593bbb58ef95f37cd0054d132ccf67ed",
+      "first": 1,
+      "last": 1012,
+      "keyframes": 19,
+      "uncertainty_flags": 4
+    },
+    {
+      "sequence": "s01/microwave_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "ba5e23d56ab3b82a86aa63eafa46c6831809418b9d3a6afc1a3c07cb3202422c",
+      "first": 1,
+      "last": 765,
+      "keyframes": 10,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/microwave_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "556942db402771a50122df916d48a04e97ce2107d5bd804fb1ea726f3eb9b521",
+      "first": 1,
+      "last": 634,
+      "keyframes": 13,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/microwave_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "5236a3fe59dcfc34634834b6efbb1fd34949cfc53d8f6a8045bf45fb5d6c65d8",
+      "first": 1,
+      "last": 662,
+      "keyframes": 26,
+      "uncertainty_flags": 2
+    },
+    {
+      "sequence": "s01/notebook_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "c3099b43f949c5f0954236fdaecc61279e695fc4093f4994815e0a070aa256b1",
+      "first": 1,
+      "last": 669,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/notebook_use_02",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "5a4704f45b32b7a2d32cd3eadc8266c194d3046805083328903bed2a77eba1c3",
+      "first": 1,
+      "last": 632,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/phone_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "547150cc8320aad12b211d80f5035cee29ecf22f5e2e892e32715b6a4828b1bc",
+      "first": 1,
+      "last": 730,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/phone_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "8af3adbf6b3421c19fa348082ef7afa1c2d8013a76a44170315ed7f1ddc54aec",
+      "first": 1,
+      "last": 718,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/phone_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "c6f62092b2a3376305ec685809b12683225f6f5676ddfc7108b118498ca360a8",
+      "first": 1,
+      "last": 729,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/scissors_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "866c0d69ee651e770789c762cce7bcd30e51d559d70b74d97d113cf22b55d4ff",
+      "first": 1,
+      "last": 762,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/scissors_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "31fb86a4394aa37a08ae5dce7bb5a11538461ae8983815ffb925ff6c32837b91",
+      "first": 1,
+      "last": 801,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/scissors_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "43bb0e149afb794bb2c2162d6b56a5e2d11af5a6ee79ed6c45e6c5be4b8206a6",
+      "first": 1,
+      "last": 709,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/waffleiron_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0e0331907e53725402bd173d97c81a87f237e832bdc4543945d762bdd98a84e8",
+      "first": 1,
+      "last": 600,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/waffleiron_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "d5a854a4ea52c6a5525fe5b093926ad09b4785afeff06cceffc77fcb62e073b2",
+      "first": 1,
+      "last": 605,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s01/waffleiron_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "6df62321f4b08f3ecf4f20a2b22f701166dc6232523207ca8e8f09927536ab82",
+      "first": 1,
+      "last": 634,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/box_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0e07a739e44c24e2cca84d8b3f197c6875fe6776ad8afcb000324d8d37625b23",
+      "first": 2,
+      "last": 575,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/box_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "e7ae7f2291011d23a694cb7d560e3de9213c2b97d06cea752aacfbffa2a82b5a",
+      "first": 2,
+      "last": 731,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/box_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3ae4b7cace51e6c7089189b0a1f4b40a1717bfd34e8a365158c4ae73c3df9b46",
+      "first": 2,
+      "last": 589,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/capsulemachine_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0bc5d3f773d768b3467a676922f25322612d0970825674ae9060c0d1d31e64d0",
+      "first": 2,
+      "last": 690,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/capsulemachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "434b99a62582bb7441836ee88d0c57d30f120d1925e80ca0fc2373fe632e2349",
+      "first": 2,
+      "last": 635,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/capsulemachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0c9908698f54ca1d43604e2ee3dd6c6c0d49613081986a3bda48a18116255ca2",
+      "first": 2,
+      "last": 698,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/espressomachine_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "2af61edd1fcb0e7657cc70aa6825d9e18041c2e465fd6421b1ac61301a1799bd",
+      "first": 2,
+      "last": 664,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/espressomachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "f041407b0ff6557c16bf9938f4597265c5578e870e8d36d2e725e415c1063191",
+      "first": 2,
+      "last": 805,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/espressomachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "28ebd491b0083aa0eaf450ab51cd847e7537ac8e06e84efaaee55f6ca45eb127",
+      "first": 2,
+      "last": 696,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/ketchup_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "7b01e673acdfef86744a50aa603bf784c050ff272fb42eb86a52c35bc38540a8",
+      "first": 2,
+      "last": 742,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/ketchup_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "11c759df8c6516b1852bb77aef6ea684cb551b4227c2f4b959a3d7774d7a6542",
+      "first": 2,
+      "last": 650,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/ketchup_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "df7607e33d655ebab1a52ea3ea07d95e6c2685749d110426502902a2759849ba",
+      "first": 2,
+      "last": 588,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/ketchup_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "67366f8fb7cdce9ae053e4b38a3eb327ec9bf8cc32d24531b803bb89fac53585",
+      "first": 2,
+      "last": 670,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/ketchup_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "6391a1472c63b711429a7d3389ed80a070ffaf636ba4a52cce5002992bf9cb20",
+      "first": 2,
+      "last": 761,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/laptop_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "2761257a1d4ef865a2b6cc75e3fb12b2175fc0a63c76e18a23ab72b8220bcfe2",
+      "first": 2,
+      "last": 749,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/laptop_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "93041d1a6aae16aa228fa8dcc6623fdf463cd1be1a6117f999b7dbb3652c6b15",
+      "first": 2,
+      "last": 660,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/laptop_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "f8c165feaad7ea1ca35e3acf4adb46aa9aaea919f703232e661633eba53503bb",
+      "first": 2,
+      "last": 741,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/microwave_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3d34ed7bbe662a01f70a52e82a04ea71312f22fdee84ced0f64efd70d96e1270",
+      "first": 2,
+      "last": 686,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/microwave_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "a4f7c9628e1341b5339135df87c3f2cd81e99198632891a5c2021276ab56695d",
+      "first": 2,
+      "last": 790,
+      "keyframes": 37,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/microwave_use_01_retake",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "97be64cd7eed7d4be72f8ff4e9fcbde03631d74aa0a6ee8be34b3c23d78f73a3",
+      "first": 2,
+      "last": 619,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/microwave_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "c0228ccf741c7c9ea63600a74c9b2c5c49e154c4f3f6660173dc953a3fbd80c8",
+      "first": 2,
+      "last": 621,
+      "keyframes": 9,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/notebook_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "b32058b5f9ccf764ad2e0ff3a9b419653b5e42f8b754c5cc4e2d10db688dcb11",
+      "first": 2,
+      "last": 711,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/notebook_use_02",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "16acc264c5063c099033209baaf3a327240d39bf984613578a8e959d5afc2b36",
+      "first": 2,
+      "last": 707,
+      "keyframes": 9,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/phone_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "c217312aa55845930ffae128a807e9e142034fb054278249186b57d9cfb5c185",
+      "first": 2,
+      "last": 652,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/phone_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "8ef71a13af251d3fc323bb34ddd3b3bac39fd0c8254ef3ceb43ff1a17c907444",
+      "first": 2,
+      "last": 665,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/phone_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "ff415adcacd76e8411b8f78e35eb0b841c8935f551b1a0c964cfa2f0fb3e14c2",
+      "first": 2,
+      "last": 636,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/scissors_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "fbdce74f53dc14a6d4e6d7803614d709b46363cf709ecc76d2024cc025b736ca",
+      "first": 2,
+      "last": 713,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/scissors_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "7e5a9cf853dca13733590bd3be2dae40c0762b8f6850a8bc16c735bd757968c2",
+      "first": 2,
+      "last": 662,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/scissors_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "ce7c6348f77882374015bef82d13e7c97ab8f08c04e884880300cb5957cbb485",
+      "first": 2,
+      "last": 798,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/waffleiron_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "d03cbc6824f3ee30020c73b09551a2c98957786d4a920bbda42c0d859ce6606b",
+      "first": 2,
+      "last": 594,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/waffleiron_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "cf714d97820e23e1fb09fd1dfa73f03be3c9929db7cb178de60bd5a446edea18",
+      "first": 2,
+      "last": 737,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s02/waffleiron_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "de9027f8f0d1064248a946ea5dc1cd0505ad46acab5b634330a6035756f903ae",
+      "first": 2,
+      "last": 653,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/box_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "e85f1078ada92a098701772e47f4d7a2cf6f1b9b84971b3459ef46d69f44baed",
+      "first": 2,
+      "last": 755,
+      "keyframes": 15,
+      "uncertainty_flags": 8
+    },
+    {
+      "sequence": "s04/box_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "2ab41d55bdfe24511209a5c811aeac5abf3618fca81808f3abfacf760541ae10",
+      "first": 2,
+      "last": 787,
+      "keyframes": 17,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/box_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3830f8a1c4e43b4a49060b2fa9f4a5aac5845d4f7dca08427d5dcdba72137ed7",
+      "first": 2,
+      "last": 678,
+      "keyframes": 17,
+      "uncertainty_flags": 2
+    },
+    {
+      "sequence": "s04/capsulemachine_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "8de7a938733b564901483d48ed8e205b2cc2eeeb76e750589f84bfc7066e538d",
+      "first": 2,
+      "last": 929,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/capsulemachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "2903ce10ef854914958c96c95247d42caa583f8c46278d0c6dae5a91128580bc",
+      "first": 2,
+      "last": 777,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/capsulemachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "e47f78b37b92d58b32db5f8d1fbb377eb63d23b99760053c037156dc5ddf790c",
+      "first": 2,
+      "last": 806,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/espressomachine_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "6d9e1493afbd3de9fb82c687e108c42e33a675494de6f417fb8ea844fae4ec60",
+      "first": 2,
+      "last": 768,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/espressomachine_use_01_retake",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "f6501267cf934fe78627e0748970ec155a8ca99e8c7312b740fa6669a62799c5",
+      "first": 2,
+      "last": 658,
+      "keyframes": 15,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/espressomachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "897a882d039d6197a0baf2aeac6f917122a3c1b308c366a5f6ec8ce038af3ec6",
+      "first": 2,
+      "last": 689,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/ketchup_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "c58715381b209a3ac4418b14ab563b057041b4ad129b96fab04ae7a71f2495b4",
+      "first": 2,
+      "last": 916,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/ketchup_use_02",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "e24289b794cfd16ed6be2f9229a8a095590d643232deaa0342b219c33127cec3",
+      "first": 2,
+      "last": 700,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/laptop_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "fbf79193794b6153fde5a5545f2b8b5fb916cec2c10cfe30548df61e2536a84e",
+      "first": 2,
+      "last": 880,
+      "keyframes": 18,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/laptop_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "0f6f175d42b27105c87c3bd2a7379ae77f274a86691d8676fb3fed861fa85aac",
+      "first": 2,
+      "last": 942,
+      "keyframes": 26,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/laptop_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "a0ba0cc1ef05a77b37ef36d59c344aee543560842f3b2cc136c2b27288400fc5",
+      "first": 2,
+      "last": 748,
+      "keyframes": 11,
+      "uncertainty_flags": 3
+    },
+    {
+      "sequence": "s04/microwave_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "c89f9cfd6cbe0d4fd9323c82333a69e37810ef2263543aea6b409a8e9b551da6",
+      "first": 2,
+      "last": 797,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/microwave_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "b5548088b4795c6ce0dab76e541d07c7960109c109195bcf7a04cd2bb108916c",
+      "first": 2,
+      "last": 776,
+      "keyframes": 27,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/microwave_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "03833706ec03ba238e94a8373420da80b9e643440111116ddd1abbecf727c8c0",
+      "first": 2,
+      "last": 816,
+      "keyframes": 18,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/notebook_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "6eac351b77b77dcb98036a5d20d65c39498bbaae0fd487407afc7badc2062a2e",
+      "first": 2,
+      "last": 917,
+      "keyframes": 19,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/notebook_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "872cddaa5af68d1f05b56cddb63caf1bc1af21831a363e4f2f815d3353295504",
+      "first": 2,
+      "last": 765,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/notebook_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0f6db5d2b4dcaeae0910d020f0a986beea156779cbd3af4032235d98a90f807c",
+      "first": 2,
+      "last": 901,
+      "keyframes": 9,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/phone_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "e8a01402fd7184602037bde9f8ef6497037a647abc95529ad1e4a7ce5c5a2aa5",
+      "first": 2,
+      "last": 770,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/phone_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "32058d9c2da81e600a93941db6c44bb29fcae90652b85dd3dd3d66e174df609e",
+      "first": 2,
+      "last": 804,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/phone_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "dfd0c21694c6eb1323207ff1164b65ec89023569fc6d96d1a3d2d17b25f24545",
+      "first": 2,
+      "last": 799,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/scissors_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "ea31cae9950f1323308c8ac3db9701c00f035ebb7bd6bf3a9439a8da9b4342fd",
+      "first": 2,
+      "last": 768,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/scissors_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "f9b42c0da3e6a9f70dcc5afe6063a62b2c863ba701d6963ace345feca9a90131",
+      "first": 2,
+      "last": 750,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/scissors_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "4a8dd5330a96b0b90caa80968307915a7e6ee2532cc88e0633bcb78e5052a620",
+      "first": 2,
+      "last": 817,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/waffleiron_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "978999eb43446933faf03b79d684dd9586cf277a6d745f88f1b49d905577be89",
+      "first": 2,
+      "last": 736,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s04/waffleiron_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "f6d4a91ed4d679a229c1da5c2898d953884d301484ab1ab34ceedadd1654bb6e",
+      "first": 2,
+      "last": 741,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/box_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "667e8cb1182e31a0501e955a4003d59c28b251cd577130fef6f083956e720886",
+      "first": 1,
+      "last": 853,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/box_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "a8fa7a7f21ab6465e30105067897a4826df408b58012e38fa2806c1a25db01ba",
+      "first": 1,
+      "last": 899,
+      "keyframes": 11,
+      "uncertainty_flags": 5
+    },
+    {
+      "sequence": "s06/box_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0803e05b83f687b78617d8f79a4a05926dd924d6c595d045d40d1e8a91b9eeeb",
+      "first": 1,
+      "last": 695,
+      "keyframes": 12,
+      "uncertainty_flags": 7
+    },
+    {
+      "sequence": "s06/box_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "112a8f34005d804c6fd3b5a04c3fa9265f932cd251688207fed7bedd8b4317fa",
+      "first": 1,
+      "last": 681,
+      "keyframes": 26,
+      "uncertainty_flags": 7
+    },
+    {
+      "sequence": "s06/capsulemachine_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0d0899e19b8b6dbfec58cd06cc23d1a1fce525ff749d2aa82adfc893edd6b1b7",
+      "first": 1,
+      "last": 651,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/capsulemachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "8bca5a1e42a4567aa7edcd0917deb4dd77d0fc515a4ba79ce2da0dc8e4833e43",
+      "first": 1,
+      "last": 845,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/capsulemachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "56cfa9ab480417d57918a3c92dc8c7fd5ddb553417ff82290ac6afea4a1efc89",
+      "first": 1,
+      "last": 721,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/espressomachine_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "fc2d8d32ac2a5ed9bae2594e5f325e19f9b0e08ea073b9c1c2d095beaf807495",
+      "first": 1,
+      "last": 766,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/espressomachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "d00002841dc9a2f7353cae3a3d01e2b377530279b8290966b6a995f28a97337c",
+      "first": 1,
+      "last": 741,
+      "keyframes": 24,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/espressomachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "76f5212aa1d4be2bb73a82b8406617ea3984e6536fe4a4b485e2cb1c4c1a9782",
+      "first": 1,
+      "last": 615,
+      "keyframes": 9,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/espressomachine_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "24ff2ba3887848fbddc29dbb7e01144f08ee6bf7692622204eec56e805fe2ef4",
+      "first": 1,
+      "last": 638,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/espressomachine_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "99824d7c865767dd7c45980d3899ed1a527a2d7b7c3c9b57d8a5adee2fa9368f",
+      "first": 1,
+      "last": 687,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/ketchup_grab_01_retake2",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "6f352485e6d9ff74a2711c58797427be14abf2f80aa98c4bbb1f5bef2de5f04c",
+      "first": 1,
+      "last": 674,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/ketchup_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "a8ef7e1eca9ecebc32d2dede878757054014434ab002ab3362858f84c7b8919f",
+      "first": 1,
+      "last": 948,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/ketchup_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "410b3004c1ef02f7b6f0e977c6e90b55ef2bbf0799b473cef49a42f655327cc5",
+      "first": 1,
+      "last": 858,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/laptop_use_01_retake",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3b20d81979299e7c153f0ac2896ef6f2df1e62f733e40c269de0e62c743c51fe",
+      "first": 1,
+      "last": 707,
+      "keyframes": 4,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/laptop_use_02_retake",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "aab72e8b0b273a10ea6987a08fc0ec0627649f1ddd8b6c203dac9f9d94ed8bed",
+      "first": 1,
+      "last": 746,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/microwave_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "4acbaf4928628768d7a90532e4335b3a5cf7af148699fbb1e73a5d9f5f448a8d",
+      "first": 1,
+      "last": 627,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/microwave_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "545bb5f4e7de33bf49a88dd618a9d25de1f516aac6e62edb210d4f2c7993533f",
+      "first": 1,
+      "last": 770,
+      "keyframes": 41,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/microwave_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "df6cdbcf974be4111fb4f9728a38909be70321c6f9084d5490a699d125c28c5d",
+      "first": 1,
+      "last": 965,
+      "keyframes": 29,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/notebook_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "9d5b6513fcbe4581832656457513469aec44090db7d7aee11152e0673635d9c0",
+      "first": 1,
+      "last": 589,
+      "keyframes": 14,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/notebook_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0c6aa8785973e19ed27fd00d01551eed32522cd8e2460a77463c636d5da359bc",
+      "first": 1,
+      "last": 674,
+      "keyframes": 16,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/notebook_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "9d1979551631f30709db869e4971c9d92e0330b4a48787498f90a2ff9374a2a9",
+      "first": 1,
+      "last": 624,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/phone_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3db2046cce70413967be567eca85d9132b070df229be739c3b32a6c249b52788",
+      "first": 1,
+      "last": 637,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/phone_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "65a69a06efb01f28b0ad514deafdf3f4c915a7d1410773229b9c16a62f3d91fb",
+      "first": 1,
+      "last": 753,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/phone_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "769da2d3566a48a590bd35f2ff8ca1c85b24596cad34a7da281bde4d2b347299",
+      "first": 1,
+      "last": 701,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/scissors_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "259eeb151fa5b9ee632102b7d3773ca5b104ec38588a3f6e0c1c049d2bbf6dc3",
+      "first": 1,
+      "last": 644,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/scissors_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "61da569464b88f434a7bbd0afcfef3a4a657a5424c0ed5e379fb6a58dc74325c",
+      "first": 1,
+      "last": 639,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/waffleiron_grab_01_retake",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "43b71f47eb33c380d311ed7015febd918d52700f20e40405d4dc9b328473f333",
+      "first": 1,
+      "last": 714,
+      "keyframes": 9,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/waffleiron_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "347f7409e8ffb9f328edc1205b217eeef07a836bb8aa9ee9695386d5ad19fe40",
+      "first": 1,
+      "last": 690,
+      "keyframes": 14,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/waffleiron_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "1e22005f8113f18b6c39c67e7c01199addf55cd96891e05fc3afc8f20666b213",
+      "first": 1,
+      "last": 723,
+      "keyframes": 22,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/waffleiron_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "f61fdbf20aedfec7f599af3db277979f49ce0f81ac51324c28e28ea25ce9f505",
+      "first": 1,
+      "last": 599,
+      "keyframes": 14,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s06/waffleiron_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "1d2372b88ca73be29b819a138ee399fcf45282b4533b7ee7a191f378c7d1f4df",
+      "first": 1,
+      "last": 690,
+      "keyframes": 9,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/box_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "b91e825cbf6c7f51ad2fa8e1ff89c394095159a6075a8699b61f2b7a11ba8eb5",
+      "first": 1,
+      "last": 725,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/box_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "af8e16a25ba9ea67f741db60785d21e00926d87c5b937ae320ab74b56c52bf48",
+      "first": 1,
+      "last": 728,
+      "keyframes": 18,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/box_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "d44ac92c0e50a6d49f80cdd79c233dfaea551709d9bda20a0471cd27bb2f206d",
+      "first": 1,
+      "last": 752,
+      "keyframes": 19,
+      "uncertainty_flags": 3
+    },
+    {
+      "sequence": "s07/capsulemachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "9d39a3db75ea5257ce8f54267bb10c734ac65a0913796f7826634b62b4dd9e6f",
+      "first": 1,
+      "last": 762,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/capsulemachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "bd0cf2cb18546fb85a26b2b404a42a06714c198e6b834fae54ee01526b1f5807",
+      "first": 1,
+      "last": 767,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/espressomachine_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3793b3110f056e6b837cdc48a27b6fbef6d4d7a9c64590437c1681ae65db4481",
+      "first": 1,
+      "last": 764,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/espressomachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "94260db762eac43333e3a2591360aa30d9a62da32d0407f13f40e0e64b78483f",
+      "first": 1,
+      "last": 663,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/espressomachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "ac78341a390878877b3ea3eb7ea7420933cfe89ac22027d0aba81f514e4a5845",
+      "first": 1,
+      "last": 662,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/ketchup_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "b18220b768eb683d1d2170e29fa86f647f73ba36a717099ff045aa6db8cb3917",
+      "first": 1,
+      "last": 705,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/ketchup_use_02",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "da4c1a1cfd61c7b4942ae9e7b4bc39b725a02c3f0b0b929902522c9429907a36",
+      "first": 1,
+      "last": 767,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/laptop_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "66018760a7900fc4ca1053c28c84d8296774c138690bec5a8fe4522fde9226c6",
+      "first": 1,
+      "last": 799,
+      "keyframes": 19,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/laptop_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "b34ea2c628a0712dd687cb3a1e8f3def46c84be3273ff75f10591ef2199a0493",
+      "first": 1,
+      "last": 826,
+      "keyframes": 17,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/laptop_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "40ec666a32860932e902f0c82475456c84a8d8264ead4c494341bd5533bd1d92",
+      "first": 1,
+      "last": 755,
+      "keyframes": 14,
+      "uncertainty_flags": 4
+    },
+    {
+      "sequence": "s07/microwave_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "9723ffde69e039642eb73182e165aa3cfae77d12072369cc9e5183405c457a3a",
+      "first": 1,
+      "last": 665,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/microwave_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "85c001cd7a2b90571dacdec74d50fb77b395f3491d37e983ffb53b2945bc039c",
+      "first": 1,
+      "last": 674,
+      "keyframes": 24,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/microwave_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "5d528b2d389c201671a508f4f8a04c8d304fed71d70f0216bca38d464e5789e6",
+      "first": 1,
+      "last": 652,
+      "keyframes": 22,
+      "uncertainty_flags": 3
+    },
+    {
+      "sequence": "s07/notebook_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "fb46298fd633587ec51838dfe2363ae5859b9dfd876300f57e28acd45cf12472",
+      "first": 1,
+      "last": 709,
+      "keyframes": 9,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/notebook_use_02",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "ab8cd3356142b59982b94e93c6b44bea0f356c63c7bcc1e0da51670874c7a213",
+      "first": 1,
+      "last": 740,
+      "keyframes": 7,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/phone_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "ff39df7a6ea83b8720d3b3b0d4d142f20fca346102dd55b5d0459962c0947506",
+      "first": 1,
+      "last": 686,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/phone_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "36421d3206ad5b1cc415ad78ca9af836a686bdf88c11c487149ce62e427f156d",
+      "first": 1,
+      "last": 721,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/phone_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "608eb9202ee903e98bc98cdaaf8f269bbb8e7ad878f2dacee215739f973046a2",
+      "first": 1,
+      "last": 914,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/scissors_grab_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "d130832e6b021babf355c01df52ac6c5e927a60e25a27a15fc9c17165d5da77c",
+      "first": 1,
+      "last": 743,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/scissors_use_01",
+      "split": "train",
+      "reused_pilot": true,
+      "annotation_sha256": "3ee6f9558da68b576a9f8a5e9095cbd2ff444cc0ed9f90d9ca0dddd4caed2e08",
+      "first": 1,
+      "last": 716,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/scissors_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "805016f50926eb117eb51d826ecac557cb7004e01c4c5972cab7cad0ee2bed50",
+      "first": 1,
+      "last": 771,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/waffleiron_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "ac9dc92580777aac2ba969424cf31168a40f127bdac838afe7fb3d79fb6f2147",
+      "first": 1,
+      "last": 809,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/waffleiron_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "09d05b3e032d25c3cfdff775b3bff0fa0b725720657b124f011da373ecb2b3f2",
+      "first": 1,
+      "last": 717,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s07/waffleiron_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "4a3ec542c56ccae63277eeef4ee4c4ba11a8687c99fec042ccbfc1da49df028c",
+      "first": 1,
+      "last": 874,
+      "keyframes": 14,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/box_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "638eee2234cbe00016a3a17c908bb970fe90678f714b379b610eb5f7da26734f",
+      "first": 1,
+      "last": 943,
+      "keyframes": 10,
+      "uncertainty_flags": 4
+    },
+    {
+      "sequence": "s08/box_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "7f57886b330caf900e487044b21b68f05e6bd7f3939305a189257cd22955b6e0",
+      "first": 1,
+      "last": 797,
+      "keyframes": 6,
+      "uncertainty_flags": 4
+    },
+    {
+      "sequence": "s08/box_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "bb2c5671da75aff745913898ed3e29da542978423f6258cb8dea781424e07154",
+      "first": 1,
+      "last": 842,
+      "keyframes": 12,
+      "uncertainty_flags": 6
+    },
+    {
+      "sequence": "s08/box_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "7a1b3ce267a9b19c72e9c8a488aab797768415458a7d5708e705310ced992bd2",
+      "first": 1,
+      "last": 794,
+      "keyframes": 15,
+      "uncertainty_flags": 3
+    },
+    {
+      "sequence": "s08/capsulemachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "148432ec6f6bc925ab854ff0b5b47fb98c7a1b7292e329a8e411330e2e7775c3",
+      "first": 1,
+      "last": 634,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/capsulemachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "beed05e9399229b0760c638dc5931523af29bb0b49ccb21046923b6caedc89d2",
+      "first": 1,
+      "last": 800,
+      "keyframes": 6,
+      "uncertainty_flags": 0
+    },
+    {
+      "sequence": "s08/capsulemachine_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "c22566b004f654e9bafa3aaf3c006984d3cac6749748c07b2ceaefbdfaab22df",
+      "first": 1,
+      "last": 614,
+      "keyframes": 18,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/capsulemachine_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "41297c5a5fec60f14452748abcf2342e53cf82653f616e4e46f569fc6f2be675",
+      "first": 1,
+      "last": 661,
+      "keyframes": 3,
+      "uncertainty_flags": 0
+    },
+    {
+      "sequence": "s08/espressomachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3835771d0719f441835338ce869d0324270783684b67341f940e5389079acf35",
+      "first": 1,
+      "last": 732,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/espressomachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "1361dc365391be5c83ab7707fbdb13eb1307b94f05bda24220cbcec1314b22c1",
+      "first": 1,
+      "last": 663,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/espressomachine_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "38d7932120ff681608d4967d0ae23fd1888e13f5f861f4372ea4fabb85ce2e42",
+      "first": 1,
+      "last": 629,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/ketchup_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "42abab44d7cb5bf9d65ee30d0ab99feb8f28910bc77efec7bbef1cc7a5c2b962",
+      "first": 1,
+      "last": 625,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/ketchup_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "85eeda286e5fcfafa21f858ea3d1d5bcc7e1cd7f39c029d86f1fc8f7d8f8d53c",
+      "first": 1,
+      "last": 657,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/ketchup_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "79ed5ef479aea733b7a4287287cdc506c8eaef71a127288626fcb1ba2119d857",
+      "first": 1,
+      "last": 655,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/ketchup_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "9e915c2334a8ba809af3fb7d1634c4cd58a7bbd31c7fc27185f1428f261730a9",
+      "first": 1,
+      "last": 653,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/laptop_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "4051c6194047ea210bfb593d3c1ef9777ba5c859ecac05ea646a0a5ef2c1a9c9",
+      "first": 1,
+      "last": 992,
+      "keyframes": 26,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/laptop_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "55fef6a99e9af6eaac4dd8b25a658e0c687259677128610ec2d6c521c027f162",
+      "first": 1,
+      "last": 652,
+      "keyframes": 39,
+      "uncertainty_flags": 3
+    },
+    {
+      "sequence": "s08/laptop_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "ae11418676bc00a615ba63c680b113c1c28e4dde7bea50f3e15546cdf2f92c36",
+      "first": 1,
+      "last": 829,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/laptop_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "751e422b37675fb0a06af68cd34678034e8484d3cbb3906765f3be6b704f95c7",
+      "first": 1,
+      "last": 780,
+      "keyframes": 37,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/microwave_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "ee7b6deb871c821cc0455419ee428e1231c14d6e8e5807160d5262170bf34319",
+      "first": 1,
+      "last": 756,
+      "keyframes": 46,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/microwave_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "22ca8617c3b34a586a7844d31743030ec1825053d2b3c0554be80f17afa0cf1e",
+      "first": 1,
+      "last": 613,
+      "keyframes": 40,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/microwave_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "1c2ec425f6000ae2df15b990f0f96b542d1fe0b9b6653666fbd910befa6c336c",
+      "first": 1,
+      "last": 754,
+      "keyframes": 34,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/microwave_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3f30388033a445758594e631cb16305ae43f10df9af3e3c6ccc2b34c9cb9b918",
+      "first": 1,
+      "last": 749,
+      "keyframes": 24,
+      "uncertainty_flags": 3
+    },
+    {
+      "sequence": "s08/notebook_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0df7ce1a6379e1e305565fea08c616cdccbcc525af8637bd6e9915cb6ccd1519",
+      "first": 1,
+      "last": 674,
+      "keyframes": 26,
+      "uncertainty_flags": 2
+    },
+    {
+      "sequence": "s08/notebook_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "951e07811ad8929614b690c3e39412b4ece30e2389620093eeed91a949f1a540",
+      "first": 1,
+      "last": 704,
+      "keyframes": 3,
+      "uncertainty_flags": 0
+    },
+    {
+      "sequence": "s08/notebook_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "db8780ebd535ac5773f228502c46ec8fe7796185dc8a8d5a5aeb2d06eb3c1982",
+      "first": 1,
+      "last": 688,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/notebook_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "c3602d1521a3b1942e596f58fde70abadcf453d18e2d22fcf0db75edc9c96f8b",
+      "first": 1,
+      "last": 865,
+      "keyframes": 13,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/phone_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "020a65b7ed23cbdcec0bbab86424db9b01147fb27a1ffe5f1fddd1918410082c",
+      "first": 1,
+      "last": 869,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/phone_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "296a9fcef6d9b78666f396ec4d7383107e08e15915f10ee28665dac2d2c4ddc1",
+      "first": 1,
+      "last": 668,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/phone_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "e99a95d86a88eda206cb8a032af23a7e6efd50e1a72d654650aa9d8faaaaf694",
+      "first": 1,
+      "last": 652,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/phone_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "f239629f2daaa772121239bd3e77a6b65ed7119e8d8116a5ff54ec2345812f43",
+      "first": 1,
+      "last": 679,
+      "keyframes": 3,
+      "uncertainty_flags": 0
+    },
+    {
+      "sequence": "s08/scissors_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "65d394579d12b05024fa8f74a5801fb4a5d0228cac0056b2ac1b4c281ac9e126",
+      "first": 1,
+      "last": 681,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/scissors_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "0c71a748c1f9e855732d9b22b2b0e0c355609a33ee6c2d29fbc4333ce1fb8cbc",
+      "first": 1,
+      "last": 907,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/scissors_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "8dac45dfb5e8e88d5c9aa69b367d47fc8c9514fce806841784667e40118049d9",
+      "first": 1,
+      "last": 785,
+      "keyframes": 3,
+      "uncertainty_flags": 0
+    },
+    {
+      "sequence": "s08/waffleiron_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "7354d4939d99356f2e1c326cd0da1d9a7a46792cacb3160f540710541d54805e",
+      "first": 1,
+      "last": 853,
+      "keyframes": 18,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/waffleiron_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "b5c46ed85383918be37881d5d61c857a24c8dd1aee2fef93cf35b7cd3e7fbd81",
+      "first": 1,
+      "last": 1066,
+      "keyframes": 4,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/waffleiron_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "98bf15606afa0c3766c5f883d4642eb3c56bf96d3af8085089740d0072519c6d",
+      "first": 1,
+      "last": 687,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s08/waffleiron_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "fcab4c91976296d5688ea30027311ad1b828bae574caec588b3d355f153c2d93",
+      "first": 1,
+      "last": 1040,
+      "keyframes": 36,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/capsulemachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "2b48db41cddb8b0a4e1f901ef95f708e94a2beb23f6ae15c8c76971e05116f14",
+      "first": 2,
+      "last": 653,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/capsulemachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "578e241723191413c9230c01b5b6abeef1725f7378cec4eefe6466395a145eba",
+      "first": 2,
+      "last": 672,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/capsulemachine_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "5a6d5db05f29d51f33e5c879c0a9b11a6a055edb0e3e64d6f4e3e5819ae82ea3",
+      "first": 2,
+      "last": 644,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/capsulemachine_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "00f3e38f5f90faa25772bbe7fca4c4b5854c1547b5d2635415e342c6bb610dfd",
+      "first": 2,
+      "last": 663,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/espressomachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "1a65a3fe7d8ba9a312ff888d7a4022b38ecc1049850a2c260b83aa2d80255d04",
+      "first": 2,
+      "last": 803,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/espressomachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "666bb6516875b765a8fd660cb32209c41c74dc69f3a2eb67689338d941c8c9d8",
+      "first": 2,
+      "last": 562,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/espressomachine_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "df79a0fb34dbca9d8cef9367ffdbdf76d8acb60a0cd412db8e5684c1a6cdb28e",
+      "first": 2,
+      "last": 605,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/espressomachine_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "69a00d6cd2df3171503e8637b5eec35c788c4ab85495a8d45c74d67bdbf3f937",
+      "first": 2,
+      "last": 596,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/ketchup_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "20e8938ac0f21ee699ae5c9c7fd9fd286cc8a2937513a1461f4a75ee3eb358a1",
+      "first": 2,
+      "last": 603,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/ketchup_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "207e4fa2144039a1a5c54dc94e3f319d28fca465a2bd929d8f0bac1e6111f917",
+      "first": 2,
+      "last": 635,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/ketchup_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "5f07bd9b9fe4e81dfecbc87d82d8f748c4de9e45bfda83824a3263346f914b93",
+      "first": 2,
+      "last": 615,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/ketchup_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "304f090bb4417f9948827214c2f0c134e892bebd1d2fc825941799a2138b9734",
+      "first": 2,
+      "last": 602,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/laptop_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "9a9bc0553d744d3fa5c38c78f884d049b4bf7cb26197d0a562cae7bca48275cc",
+      "first": 2,
+      "last": 615,
+      "keyframes": 7,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/laptop_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "11482e3eef84195b283887672fa86a5cf0fd555546b3584a315facff2c091d78",
+      "first": 2,
+      "last": 623,
+      "keyframes": 16,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/laptop_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "e1ab72a01a57eb3443af4ebb566fa35e13f68affa55a7ec2a9d4256a2a47fde2",
+      "first": 2,
+      "last": 541,
+      "keyframes": 15,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/laptop_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "9b77eeb6137936a9982a04e0a839f12f1e17d63c1a25e1ef3b27a931cdfed31d",
+      "first": 2,
+      "last": 592,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/microwave_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "353b9927955460f63c6bd1be9cc7923c06c9adb4d893376922cec4a63eb1d061",
+      "first": 2,
+      "last": 737,
+      "keyframes": 36,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/microwave_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "3c0f8c4f17f1ce2ff7a82af2963933791dc57332130f62129d44dc6156c6b575",
+      "first": 2,
+      "last": 714,
+      "keyframes": 32,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/microwave_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "2fa2def1fc7ff0b57c174a064b1cedcb53d4240cd0d0744abbdc544eea381c16",
+      "first": 2,
+      "last": 586,
+      "keyframes": 10,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/microwave_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "cdbc5cbb8477667d03c7feaff938d35838171bc0a75f1db30037d130f997f35e",
+      "first": 2,
+      "last": 633,
+      "keyframes": 13,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/notebook_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "2cb59f52523d862df85550ea9f7fda3bc79087f048ce1c36ed5916383a7d0684",
+      "first": 2,
+      "last": 654,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/notebook_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "f3953b063ea1a652024b5aa0bf6bdcfce6868c6528ed41a00516718f67da52c8",
+      "first": 2,
+      "last": 681,
+      "keyframes": 7,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/notebook_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "c48d9dec4b426a7eb33f525f64e76b30c469ce0e9fe6f16eb74536cd834579c1",
+      "first": 2,
+      "last": 654,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/notebook_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "eed07e1adcb7edf0fbf9bec9d7e4af3cde6c700fdde176584a1d8cc9fa70cbd8",
+      "first": 2,
+      "last": 689,
+      "keyframes": 10,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/phone_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "119f9cf999debd1f552b59cc33aef6e1ee814340374f3fbe85be347090edca58",
+      "first": 2,
+      "last": 653,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/phone_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "1f5f3ccf1ec54525bb8acac772199cde337c70b9e4bfd6146eeebd66616ef183",
+      "first": 2,
+      "last": 681,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/scissors_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "242cb1bfd7d350eb8b0dfabd9e3d890a9c56d1599ff3e5458a083fefdc37f018",
+      "first": 2,
+      "last": 723,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/scissors_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "a881e2c4c42eef006681e09817de463171a84bba2440af8a530209c32e20cf3d",
+      "first": 2,
+      "last": 663,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/scissors_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "5e1cf16dee295e575c5b5b31281120249fa1f81360b6f5d76f19da8cc327fe20",
+      "first": 2,
+      "last": 651,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/waffleiron_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "723d1f3b8004852941791f5636162ee304d89517551dbf6a34d197daeb705b5e",
+      "first": 2,
+      "last": 661,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/waffleiron_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "abf8c03159cf81cf56669e8bab276f813497c6e6e043cf24b18eeab71bc1ecb8",
+      "first": 2,
+      "last": 705,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/waffleiron_use_03",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "dd532838a407058329b487fd7e384da1b78b6aaca03c5444b537b1645034ea55",
+      "first": 2,
+      "last": 621,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s09/waffleiron_use_04",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "f2101109ec3983158409992a07edd1a97c6e66d80476af6962808213f9c801bd",
+      "first": 2,
+      "last": 614,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/box_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "87a6e543cc188570583b116d943db8be78298a8e213824b54c1a1e57310d3704",
+      "first": 1,
+      "last": 722,
+      "keyframes": 16,
+      "uncertainty_flags": 2
+    },
+    {
+      "sequence": "s10/box_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "24aee8cfbd7330043c51a00bf787e695036cb387dad076ebfad52de88d87ef6c",
+      "first": 1,
+      "last": 853,
+      "keyframes": 23,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/capsulemachine_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "2fb4ad9b077577ae7c511dfc3ef22df1536326c3a20cf4356b41198a173ff3e3",
+      "first": 1,
+      "last": 732,
+      "keyframes": 7,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/capsulemachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "66a725b8a257ca2f722084e6956679f4caf6a657aec54e2e81489ea96aa50fba",
+      "first": 1,
+      "last": 679,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/espressomachine_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "93be7358e70b760cae5b5e2869963cd58731357a37edae057f34bc48a6130937",
+      "first": 1,
+      "last": 636,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/ketchup_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "6cc0508c5b08457e707fc95d248b94d240e5693613dd0a403016b11443163984",
+      "first": 1,
+      "last": 681,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/ketchup_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "90028bc2a5ed105c06ecc381c7d46efe16e1f4f3911d635096798baf5e7fc64c",
+      "first": 1,
+      "last": 666,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/ketchup_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "29939f6e685af16c9ed7e0ad4d30976e504423180fe342757197a68d2f53fe2c",
+      "first": 1,
+      "last": 600,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/laptop_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "ac22b6070a221739a05784a5e3559a0bccb7d76c0e237f5d6b2f40488e5403ad",
+      "first": 1,
+      "last": 659,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/laptop_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "be8578b1790c11c734857843ea743156f9bdeef3603c4da81a1b52c19587321f",
+      "first": 1,
+      "last": 969,
+      "keyframes": 29,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/notebook_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "4150f03c5d1534240c356ffc15f52e3a592f0ed38a903848f3a6eec52cd5aa20",
+      "first": 1,
+      "last": 877,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/notebook_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "02022e8af274953c8b9d588d43755de83dfc0db88d0278390acf5452c40917ff",
+      "first": 1,
+      "last": 706,
+      "keyframes": 8,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/phone_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "49cff7a39a636727ca1a128c0aafd77d2da1eb4fa74b4fb95ff32d6ecead584b",
+      "first": 1,
+      "last": 621,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/phone_use_01_retake",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "e0535e50a99ecb24e9c54b93c5b8354f8f8c4b466b5ba4f2c54444afd759212d",
+      "first": 1,
+      "last": 739,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/phone_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "8ab49e09e3ded180e40197a2f239a9e1898d094687dbebe024cb7286a9257a6d",
+      "first": 1,
+      "last": 932,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/scissors_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "170deaadd3c256a84fe27459d868358ba8be2dc81ec0777fd790a6415410b56b",
+      "first": 1,
+      "last": 645,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/waffleiron_grab_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "56f951f69d1e9e8a59ee44e210b00aa5e00177fb0ff366789bfa40ff753da760",
+      "first": 1,
+      "last": 727,
+      "keyframes": 9,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/waffleiron_use_01",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "b0ef311e80349dabbabde61b88e3f01ab1a3da81016ca0c2faab88ff6381a2af",
+      "first": 1,
+      "last": 676,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s10/waffleiron_use_02",
+      "split": "train",
+      "reused_pilot": false,
+      "annotation_sha256": "65109115eb0adc3e11dc53b5ce67d07d1860d14f356ded414287b008e97f2865",
+      "first": 1,
+      "last": 734,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/box_grab_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "6f6d1e7e19b463e71cd20cb3f5ca3ba850aa6f2845453e0a8fae1d51c25cd6c6",
+      "first": 1,
+      "last": 677,
+      "keyframes": 5,
+      "uncertainty_flags": 8
+    },
+    {
+      "sequence": "s05/box_use_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "4ac7c70b116031009fd4b49a37d56e7fd7cfdee78988b1dc9afe30b14cf20814",
+      "first": 1,
+      "last": 736,
+      "keyframes": 26,
+      "uncertainty_flags": 5
+    },
+    {
+      "sequence": "s05/capsulemachine_grab_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "138443cbb5d6e2672093e53e27911f5a85aa1171e781f626e46d90495ee63a9f",
+      "first": 1,
+      "last": 748,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/capsulemachine_use_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "b352d9ca7cbb5783c5d12680b9c4e4204aa77de2439b412de978fee72d44d10d",
+      "first": 1,
+      "last": 691,
+      "keyframes": 6,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/espressomachine_grab_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "de31b87df44906a04b6a1d4ee048845aba47605b221c457bf231fcc8a2e123db",
+      "first": 1,
+      "last": 890,
+      "keyframes": 20,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/espressomachine_use_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "d676608e9319be841172555dc8da91a7b791b481a0fe713b2a38e5d5a5c13a0e",
+      "first": 1,
+      "last": 668,
+      "keyframes": 18,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/ketchup_grab_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "d2f3de4dbbfe548543990b2360fa5d394cab9aaedf806437e7438e7d1ff7df03",
+      "first": 1,
+      "last": 768,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/ketchup_use_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "2254334f2a664858e0d50a25fc59bdb6b11abced73eff5308ff1a845bdfc16be",
+      "first": 1,
+      "last": 777,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/laptop_grab_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "268e9c278ab86591de02f9d84b8742a58d465ed88472c9e754f412fb1d49c793",
+      "first": 1,
+      "last": 830,
+      "keyframes": 21,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/laptop_use_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "4ac6116d46cc333879dbb7a87827abfd097d4df70f1404ab3dd04f920f4ee08a",
+      "first": 1,
+      "last": 766,
+      "keyframes": 46,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/microwave_grab_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "6a0bacb38189dfdccd810c69873380424163d14e2fc510b0b61e3c22196691a8",
+      "first": 1,
+      "last": 690,
+      "keyframes": 12,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/microwave_use_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "0a591e9fb7a08e4cc525e7dbbc2608fa45356d4275090952a5cf39f7dd8a0ef5",
+      "first": 1,
+      "last": 779,
+      "keyframes": 25,
+      "uncertainty_flags": 10
+    },
+    {
+      "sequence": "s05/mixer_grab_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "621ad598ee387b6844a1a0ec07e80a408a9ac2acb06161d1aae19068afd244d6",
+      "first": 1,
+      "last": 781,
+      "keyframes": 28,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/mixer_use_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "f1840112757def04a527039554b833f4a01809bc762e44cd6adf88836c8d0653",
+      "first": 1,
+      "last": 664,
+      "keyframes": 5,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/notebook_grab_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "fbc983ac016af1f3db4d0b15283f99a1a4ee63d2cfc4d47f3ae6467359b767ae",
+      "first": 1,
+      "last": 942,
+      "keyframes": 33,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/notebook_use_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "e81b200ff5edff784a0afe200f702bb39321a8061d27db69c58bf3bd59227300",
+      "first": 1,
+      "last": 785,
+      "keyframes": 11,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/phone_grab_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "bffd6f1f0effc6b4c2381facfbe5e241dc3b555069687b02b46188bad5a82f6b",
+      "first": 1,
+      "last": 819,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/phone_use_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "c1909fc801a951403fc99d5c373ae2906dec0c43b819e3bfdb46f65e26b7455b",
+      "first": 1,
+      "last": 728,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/scissors_grab_01",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "841c76cb19337ece63b8e8ca44713ccfb0682cb1d3f654674a06a1b96809ab5c",
+      "first": 1,
+      "last": 676,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/scissors_use_01_retake",
+      "split": "validation",
+      "reused_pilot": true,
+      "annotation_sha256": "0c5d2a9e0569556e33cbe30eea16a10a27d7eb97c681012d549b58477ef51c66",
+      "first": 1,
+      "last": 841,
+      "keyframes": 3,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/waffleiron_grab_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "b4fa52f3d19e43d1b296ea3234045295c71f80ade85763e3c4eb0aa9c18797f0",
+      "first": 1,
+      "last": 624,
+      "keyframes": 9,
+      "uncertainty_flags": 1
+    },
+    {
+      "sequence": "s05/waffleiron_use_01",
+      "split": "validation",
+      "reused_pilot": false,
+      "annotation_sha256": "7253e3ef36087d7045762dc14c9cef5549d8748174dcdd15acf426bae5f2d1db",
+      "first": 1,
+      "last": 689,
+      "keyframes": 14,
+      "uncertainty_flags": 1
+    }
+  ]
+}

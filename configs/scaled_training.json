@@ -1,0 +1,21 @@
+{
+  "epochs": 40,
+  "stop_after_epochs": 10,
+  "batch_size": 128,
+  "workers": 2,
+  "unfreeze": true,
+  "lr": 0.0001,
+  "encoder_lr": 1e-05,
+  "weight_decay": 0.0001,
+  "coordinate_weight": 100,
+  "visibility_weight": 1,
+  "residual_cap": 25,
+  "warmup_steps": 500,
+  "grad_clip": 1,
+  "seed": 0,
+  "continuation": {
+    "stop_after_epochs": 15,
+    "resume_lr_scale": 0.3446245420875924
+  },
+  "selected_epoch": 13
+}

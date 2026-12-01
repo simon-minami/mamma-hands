@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-23",
+  "status": "Required exclusion for all future train, validation, test and overfit datasets",
+  "frame_convention": "Source image filename index, not GT row; GT row = source image - subject ioi_offset",
+  "policy": "Exclude every source image before the first verified normally exposed review sample. Applies to both hands and all cameras. Review new sequences before admitting them.",
+  "evidence": "First four available review samples measured in all eight exocentric cameras for all 52 sequences; first/second sample camera-7 contact sheet visually reviewed. First sample is dark in every sequence; second sample is normally exposed in all eight views. Intermediate native frames were not individually inspected, so the cutoff is conservative, not an exact transition estimate.",
+  "measurements": "outputs/dark-opening-review/measurements.json",
+  "contact_sheet": "outputs/dark-opening-review/contact.jpg",
+  "sequences": {
+    "s01/notebook_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s01/notebook_use_02": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s01/laptop_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s01/laptop_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s01/scissors_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s01/scissors_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s01/phone_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s01/phone_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s01/ketchup_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s01/ketchup_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s02/notebook_use_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s02/notebook_use_02": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s02/laptop_use_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s02/laptop_grab_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s02/scissors_use_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s02/scissors_grab_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s02/phone_use_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s02/phone_grab_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s02/ketchup_use_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s02/ketchup_grab_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/notebook_use_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/notebook_grab_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/laptop_use_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/laptop_grab_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/scissors_use_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/scissors_grab_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/phone_use_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/phone_grab_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/ketchup_use_02": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s04/ketchup_grab_01": {
+      "dark_source_image_verified": 2,
+      "min_source_frame": 7
+    },
+    "s07/notebook_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s07/notebook_use_02": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s07/laptop_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s07/laptop_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s07/scissors_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s07/scissors_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s07/phone_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s07/phone_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s07/ketchup_use_02": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s07/ketchup_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/notebook_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/notebook_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/laptop_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/laptop_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/scissors_use_01_retake": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/scissors_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/phone_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/phone_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/ketchup_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/ketchup_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/mixer_use_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    },
+    "s05/mixer_grab_01": {
+      "dark_source_image_verified": 1,
+      "min_source_frame": 6
+    }
+  }
+}

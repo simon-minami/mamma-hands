@@ -1,0 +1,30 @@
+{
+  "s01/capsulemachine_use_01": {
+    "status": "excluded from scaled dataset by user",
+    "object": "Separate movable wooden cup",
+    "evidence": "outputs/scaled-data/box-timeline-v2/review/s01-capsulemachine_use_01.jpg",
+    "source_frames_with_cup_visible": [
+      110,
+      221,
+      336,
+      446,
+      471,
+      561,
+      671,
+      721,
+      783
+    ],
+    "note": "Cup changes position on table and is manipulated by a hand. Support-box annotation does not cover it. Determine whether ARCTIC models this component; otherwise handle affected hand-camera crops before final visibility targets. No blanket crop rejection inferred from 2D overlap."
+  },
+  "s01/espressomachine_grab_01": {
+    "status": "dismissed after targeted reinspection; retain sequence",
+    "object": "Small separate wooden cylinder/cup near the support box",
+    "evidence": "outputs/scaled-data/box-timeline-v2/review/s01-espressomachine_grab_01.jpg",
+    "source_frames_with_cup_visible": [
+      321,
+      326,
+      663
+    ],
+    "note": "Reinspected current camera-8 crops at source frames 321, 326, 663 on 2026-11-24. No separate cylinder/cup visible; previously flagged protrusion appears part of espresso-machine prop. Earlier extra-object warning withdrawn."
+  }
+}
